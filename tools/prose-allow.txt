@@ -1,0 +1,2 @@
+# Lines of prose that mean to name an older form, one per line:
+# docs/chapterN/page.md: the line, as it stands

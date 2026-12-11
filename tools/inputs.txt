@@ -1,0 +1,4 @@
+# Keyboard input for a program, where the default, a 7 on each line, will not do:
+# a line `== chapNN/sectN/Name.java`, then the lines it reads.
+== chap03/sect6/FavoriteTime.java
+07:30
