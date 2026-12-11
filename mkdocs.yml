@@ -1,5 +1,8 @@
 site_name: Java for CMSC 120
 site_url: https://ulysses4ever.github.io/cmsc-120/
+copyright: >-
+  A derivative of Drue Coles' <a href="https://drue-coles.github.io/cmsc-120/">Java for CMSC 120</a>,
+  prepared by Artem Pelenitsyn. Both are dedicated to the public domain under CC0 1.0.
 
 theme:
   name: material

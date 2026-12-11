@@ -1,5 +1,11 @@
 # Java for CMSC 120
 
+*This edition is a derivative of Drue Coles'
+[Java for CMSC 120](https://drue-coles.github.io/cmsc-120/), prepared by Artem Pelenitsyn for
+CMSC 120 at Commonwealth University. Its programs are written in the compact form of Java 25: a file
+of methods with `void main()` and no class around them. The
+[changelog](https://github.com/ulysses4ever/cmsc-120/blob/master/CHANGELOG.md) lists what changed.*
+
 Java is a prominent programming language and software development platform used to build
 applications for a broad range of computing environments, from mobile devices and desktops to
 large-scale distributed systems. It supports object-oriented programming, a design philosophy that
@@ -19,6 +25,5 @@ interface types, inheritance, polymorphism, and exception handling.
 #### Source Code
 
 All program listings are available under `code/src/` at 
-<a href="https://github.com/drue-coles/cmsc-120">https://github.com/drue-coles/cmsc-120</a>.
-Each program compiles with Java 17, except in rare cases where a newer language or library feature 
-is used for simplicity. In such cases, an accompanying comment indicates the required Java version.
+<a href="https://github.com/ulysses4ever/cmsc-120">https://github.com/ulysses4ever/cmsc-120</a>.
+Each program compiles and runs with Java 25, which compact source files need.
