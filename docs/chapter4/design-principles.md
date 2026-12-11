@@ -41,7 +41,7 @@ order. The static methods `Math.min` and `Math.max` are used to determine the mi
 values, from which the median is easily determined. The code is simple and correct, but monolithic: 
 all the work is packed into `main`.
 
-#### Listing 4.1.3 - [ThreeDiceRoller.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap04/sect1/ThreeDiceRoller.java)
+#### Listing 4.1.3 - [ThreeDiceRoller.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap04/sect1/ThreeDiceRoller.java)
 ``` java title="ThreeDiceRoller.java"
 --8<-- "code/src/chap04/sect1/ThreeDiceRoller.java"
 ```

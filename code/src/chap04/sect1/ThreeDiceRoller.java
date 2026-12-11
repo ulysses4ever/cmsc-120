@@ -1,5 +1,3 @@
-package chap04.sect1;
-
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
@@ -7,35 +5,32 @@ import java.util.concurrent.ThreadLocalRandom;
  *
  * @author Drue Coles
  */
-public class  ThreeDiceRoller {
+void main() {
 
-   public static void main(String[] args) {
+   ThreadLocalRandom rand = ThreadLocalRandom.current();
+   final int sides = 6;
 
-      ThreadLocalRandom rand = ThreadLocalRandom.current();
-      final int sides = 6;
+   // first player
+   int die1 = rand.nextInt(1, sides + 1);
+   int die2 = rand.nextInt(1, sides + 1);
+   int die3 = rand.nextInt(1, sides + 1);
 
-      // first player
-      int die1 = rand.nextInt(1, sides + 1);
-      int die2 = rand.nextInt(1, sides + 1);
-      int die3 = rand.nextInt(1, sides + 1);
+   // sort the values
+   int lo = Math.min(die1, Math.min(die2, die3));
+   int hi = Math.max(die1, Math.max(die2, die3));
+   int mid = (die1 + die2 + die3) - lo - hi;
 
-      // sort the values
-      int lo = Math.min(die1, Math.min(die2, die3));
-      int hi = Math.max(die1, Math.max(die2, die3));
-      int mid = (die1 + die2 + die3) - lo - hi;
+   IO.println("Player 1 rolls %d-%d-%d ".formatted(lo, mid, hi));
 
-      System.out.printf("Player 1 rolls %d-%d-%d %n", lo, mid, hi);
+   // second player
+   die1 = rand.nextInt(1, sides + 1);
+   die2 = rand.nextInt(1, sides + 1);
+   die3 = rand.nextInt(1, sides + 1);
 
-      // second player
-      die1 = rand.nextInt(1, sides + 1);
-      die2 = rand.nextInt(1, sides + 1);
-      die3 = rand.nextInt(1, sides + 1);
+   // sort the values
+   lo = Math.min(die1, Math.min(die2, die3));
+   hi = Math.max(die1, Math.max(die2, die3));
+   mid = (die1 + die2 + die3) - lo - hi;
 
-      // sort the values
-      lo = Math.min(die1, Math.min(die2, die3));
-      hi = Math.max(die1, Math.max(die2, die3));
-      mid = (die1 + die2 + die3) - lo - hi;
-
-      System.out.printf("Player 2 rolls %d-%d-%d%n", lo, mid, hi);
-   }
+   IO.println("Player 2 rolls %d-%d-%d".formatted(lo, mid, hi));
 }

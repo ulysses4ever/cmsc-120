@@ -1,5 +1,3 @@
-package chap04.sect2;
-
 import java.util.concurrent.ThreadLocalRandom;
 import javafx.application.Application;
 import javafx.scene.Scene;
@@ -39,7 +37,7 @@ public class RandomOvals extends Application {
    /**
     * Creates and returns an oval shape with a randomly assigned color and angle of rotation.
     */
-   private static Ellipse randomOval(double width, double height) {
+   Ellipse randomOval(double width, double height) {
       // constructor expects horizontal/vertical radius, not full width/height
       Ellipse ellipse = new Ellipse(width / 2, height / 2);
       ellipse.setFill(null);
@@ -52,7 +50,7 @@ public class RandomOvals extends Application {
    /**
     * Creates and returns a color with random RGB components.
     */
-   private static Color randomColor() {
+   Color randomColor() {
       ThreadLocalRandom rand = ThreadLocalRandom.current();
       double r = rand.nextDouble();
       double g = rand.nextDouble();
@@ -62,7 +60,7 @@ public class RandomOvals extends Application {
       return Color.color(r, g, b).brighter().brighter();
    }   
 
-   public static void main(String[] args) {
-      launch(args);
+   void main() {
+      launch();
    }
 }
