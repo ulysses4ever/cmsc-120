@@ -100,7 +100,7 @@ floating-point value, floating-point division produces the exact quotient. The r
 (`%`) yields the portion of `x` that is left after subtracting as many multiples of `y` as possible. 
 These ideas are illustrated in Listing 2.3.4.
 
-#### Listing 2.3.5 - [ArithmeticDemo.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap02/sect3/ArithmeticDemo.java)
+#### Listing 2.3.5 - [ArithmeticDemo.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap02/sect3/ArithmeticDemo.java)
 ``` java title="ArithmeticDemo.java"
 --8<-- "code/src/chap02/sect3/ArithmeticDemo.java"
 ```
@@ -115,12 +115,12 @@ These ideas are illustrated in Listing 2.3.4.
 The variable `z` is initialized to the value of the expression `(x + y) * (x - y)`, which is -16 
 since `x` and `y` are 3 and 5, respectively. The first output statement passes `z` (an `int` 
 variable) to `println`, not `"z"` (a string literal), so the output is -16 rather than the letter 
-`z`. There are versions of `println` for each primitive type.
+`z`. The version of `println` that takes an argument accepts a value of any type, a primitive included.
 
 This is an example of **method overloading**: an object can have multiple methods with the same 
-name if they differ in the type or number of their arguments. The `println` method is overloaded to 
-handle different argument types, allowing the same method name to be used for strings, integers, and 
-other primitives.
+name if they differ in the type or number of their arguments. The `println` method is overloaded in this way: 
+one version takes a single argument, of any type, and outputs it, and another takes no arguments and 
+outputs only a line separator.
 
 ## 2.3.6 Choosing Variable Names
 

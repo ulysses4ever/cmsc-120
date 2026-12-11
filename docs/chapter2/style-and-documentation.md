@@ -109,7 +109,7 @@ also be written with end-of-line comments:
 Classes are preceded by a special kind of block comment called a **doc comment**, which begins with 
 an extra asterisk (`/**`). Doc comments are recognized by the **Javadoc** tool (part of the JDK), 
 which reads them to generate web-based documentation in a standard format — the one used by the 
-Java API Specification. In this book, a doc comment for a main class consists of a concise 
+Java API Specification. In this book, a doc comment for a program consists of a concise 
 description of the program’s purpose, followed by a blank line and the author’s name; for example:
 
 

@@ -1,16 +1,16 @@
 # 2.2 Console Output
 
-**Key terms:** console application, statement, package statement, standard output stream, string 
+**Key terms:** console application, statement, string 
 literal, syntax, syntax error, compile-time error, whitespace, logic error, bug, runtime error
 
 ## 2.2.1 Output Statements
 
 A **console application** interacts with the user through a text interface: input is typed at a 
-keyboard, and output appears in a terminal window. Listing 2.2.1 consists of a main class and a 
+keyboard, and output appears in a terminal window. Listing 2.2.1 consists of a 
 `main` method containing a single statement. In Java, **statements** play the same role as 
 imperative sentences in English: they are commands, and each ends with a semicolon.
 
-#### Listing 2.2.1 - [Greetings.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap02/sect2/Greetings.java)
+#### Listing 2.2.1 - [Greetings.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap02/sect2/Greetings.java)
 ``` java title="Greetings.java"
 --8<-- "code/src/chap02/sect2/Greetings.java"
 ```
@@ -20,33 +20,19 @@ imperative sentences in English: they are commands, and each ends with a semicol
     A star shines on the hour of our meeting.
     ```
 
-The first line of the listing is a **package statement**. As noted in the previous chapter, a 
-package is a collection of related classes.  Package statements have no effect on execution, but 
-they tell the compiler where the file is stored within the project or library to which it belongs. 
-For example, the package name 'javabook.chap2.sect2' in Listing 2.2.1 corresponds to a directory 
-path 'javabook/chap2/sect2' within the project’s source directory. By convention, only lowercase 
-letters are used, with periods as separators. 
-
-Package names in the Java API start with 'java' or 'javax'; for example, the 'java.time' package 
-contains classes representing dates, times, instants, and durations.
-
-Packages are not required — in principle, all source files of a project could be placed directly 
-within its source folder — but even for small projects it is considered best practice to organize 
-its classes into one or more packages.
-
 The 'main' method of Listing 2.2.1 contains a single output statement. Console I/O (input and 
 output) is a complicated activity requiring specialized knowledge of the underlying system, but the 
 details are made simple for Java programmers because the standard library provides convenient 
 abstractions.
 
-`System.out` refers to the **standard output stream** object created automatically. The `println` 
-method of this object prints text to the console and moves the cursor to the next line. The argument 
+`IO` is a class that provides methods for console input and output. Its `println` 
+method prints text to the console and moves the cursor to the next line. The argument 
 passed to `println` is a **string literal**: a sequence of characters enclosed in double quotation 
 marks.
 
 ## 2.2.2 Syntax and Compile-Time Errors
 
-Because Java is case-sensitive, a program will not compile if, for example, the keyword `public` is
+Because Java is case-sensitive, a program will not compile if, for example, the keyword `void` is
 capitalized. It will also fail to compile if a semicolon is omitted at the end of a statement, 
 square brackets are used where curly braces are required, or any other syntactic rule is violated. 
 The **syntax** of a programming language is the set of rules governing the structure of valid code, 
