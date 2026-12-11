@@ -1,0 +1,2658 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://ulysses4ever.github.io/cmsc-120/chapter7/practice-problems/">
+      
+      
+        <link rel="prev" href="../two-dim-arrays/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>7.5 Practice Problems - Java for CMSC 120</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#75-practice-problems" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Java for CMSC 120" class="md-header__button md-logo" aria-label="Java for CMSC 120" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Java for CMSC 120
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              7.5 Practice Problems
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Java for CMSC 120" class="md-nav__button md-logo" aria-label="Java for CMSC 120" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Java for CMSC 120
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 1: The Programming Environment
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Chapter 1: The Programming Environment
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter1/what-is-a-program/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1.1 What is a Program?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter1/story-of-java/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1.2 The Story of Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter1/installing-java/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1.3 Installing Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter1/standard-library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1.4 The Standard Java Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 2: Anatomy of a Simple Program
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Chapter 2: Anatomy of a Simple Program
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter2/empty-program/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.1 An Empty Program
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter2/console-output/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.2 Console Output
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter2/variables-and-arithmetic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.3 Variables and Arithmetic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter2/style-and-documentation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.4 Style and Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 3: Using Objects
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Chapter 3: Using Objects
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter3/strings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3.1 Strings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter3/creating-objects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3.2 Creating Objects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter3/random-numbers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3.3 Random Numbers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter3/keyboard-input/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3.4 Keyboard Input
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter3/biginteger/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3.5 Unbounded Integers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter3/dates-times/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3.6 Dates and Times
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter3/graphics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3.7 Graphics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter3/practice-problems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3.8 Practice Problems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 4: Helper Methods
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Chapter 4: Helper Methods
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter4/design-principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4.1 Design Principles for Modular Programs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter4/helper-methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4.2 Helper Methods in Practice
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter4/practice-problems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4.3 Practice Problems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 5: Decisions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Chapter 5: Decisions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter5/boolean-expressions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.1 Boolean Expressions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter5/if-statements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.2 if Statements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter5/if-else-statements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.3 if-else Statements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter5/switch-statements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.4 switch Statements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter5/logical-operators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.5 Logical Operators
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter5/practice-problems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5.6 Practice Problems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 6: Loops
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Chapter 6: Loops
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter6/while-loops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.1 while Loops
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter6/for-loops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.2 for Loops
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter6/monte-carlo-simulations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.3 Monte Carlo Simulations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter6/nested-loops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.4 Nested Loops
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../chapter6/practice-problems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6.5 Practice Problems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 7: Arrays
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Chapter 7: Arrays
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../linear-arrays/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7.1 Linear Arrays
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../balls-bins/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7.2 Balls into Bins
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../array-lists/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7.3 ArrayLists
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-dim-arrays/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7.4 Two-Dimensional Arrays
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7.5 Practice Problems
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7.5 Practice Problems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#751-linear-arrays" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5.1 Linear Arrays
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#752-monte-carlo-simulations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5.2 Monte Carlo Simulations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#753-array-lists" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5.3 Array Lists
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#754-two-dimensional-arrays" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5.4 Two-Dimensional Arrays
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#751-linear-arrays" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5.1 Linear Arrays
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#752-monte-carlo-simulations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5.2 Monte Carlo Simulations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#753-array-lists" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5.3 Array Lists
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#754-two-dimensional-arrays" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5.4 Two-Dimensional Arrays
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="75-practice-problems">7.5 Practice Problems</h1>
+<h2 id="751-linear-arrays">7.5.1 Linear Arrays</h2>
+<p><strong>a. Dice Sums Deluxe.</strong>  Prompts the user for a number of dice and the number of sides per die, 
+and estimates by Monte Carlo simulation the probability of each possible sum. The results are 
+displayed as a horizontal bar chart.</p>
+<details>
+<summary>Output 7.5.1a</summary>
+<div class="highlight"><pre><span></span><code>Number of dice: 3
+Number of sides per die: 5
+
+SUM PROBABILITY
+ 3  0.8% ★
+ 4  2.4% ★★
+ 5  4.8% ★★★★★
+ 6  8.0% ★★★★★★★★
+ 7 12.0% ★★★★★★★★★★★★
+ 8 14.4% ★★★★★★★★★★★★★★
+ 9 15.2% ★★★★★★★★★★★★★★★
+10 14.4% ★★★★★★★★★★★★★★
+11 12.0% ★★★★★★★★★★★★
+12  8.0% ★★★★★★★★
+13  4.8% ★★★★★
+14  2.4% ★★
+15  0.8% ★
+</code></pre></div>
+</details>
+<p>To solve this problem, adapt Listing 7.1.1b so that it works for any number of dice and any 
+number of sides.</p>
+<hr />
+<p><strong>b. Random Anagram.</strong> Prompts the user for a line of text and outputs a random anagram (the same 
+characters in random order). </p>
+<details>
+<summary>Output 7.5.1b-1</summary>
+<div class="highlight"><pre><span></span><code>A line of text: ULTRAVIOLET 
+Random anagram: ITTERULLAVO
+</code></pre></div>
+</details>
+<details>
+<summary>Output 7.5.1b-2</summary>
+<div class="highlight"><pre><span></span><code>A line of text: That&#39;s no moon! 
+Random anagram: shot! aT noom&#39;n
+</code></pre></div>
+</details>
+<p>Use the <code>Scanner</code> method <code>nextLine</code> to read the input, and pass the resulting string to a helper 
+method that returns a random anagram. The helper method should first convert the string to an array
+of characters. Although the conversion could easily be coded from scratch, the <code>String</code> class 
+provides the <code>toCharArray</code> method.</p>
+<p>The next step is to shuffle the array. The most efficient algorithm for this is known as the 
+<em><a href="https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle">Fisher–Yates shuffle</a></em> (or 
+the <em>Knuth shuffle</em>). Traverse the array from beginning to end, swapping each character with a 
+randomly chosen character at the same or a subsequent position. After shuffling the array, convert
+it back to a string and return it. Converting the array back to a string requires only a single line 
+of code using the <code>String</code> constructor that takes a <code>char[]</code> argument.</p>
+<hr />
+<p><strong>c. Distinct Random Numbers.</strong> Prompts the user for two positive integers <em>k</em> and <em>n</em>, and outputs 
+a sorted list of <em>k</em> distinct random non-negative integers less than <em>n</em>. </p>
+<details>
+<summary>Output 7.5.1c-1</summary>
+<div class="highlight"><pre><span></span><code>Enter number of integers to generate and upper bound: 5 99 
+17 23 39 56 81
+</code></pre></div>
+</details>
+<details>
+<summary>Output 7.5.1c-2</summary>
+<div class="highlight"><pre><span></span><code>Enter number of integers to generate and upper bound: 6 10 
+2 3 5 6 8 9
+</code></pre></div>
+</details>
+<p>A convenient approach is to initialize an array with the integers from 0 to <em>n</em> − 1, shuffle it,
+and then output the first <em>k</em> elements. To shuffle the array, use the technique described in the 
+previous problem.</p>
+<hr />
+<p><strong>d. Line of Coins.</strong> One hundred coins are arranged in a line, all tails-up. The coins are indexed 
+from 1 to 100. Plato is bored, so he turns over every coin. That was fun, so he then turns over 
+every second coin (2, 4, 6, ...). Next, he turns over every third coin (3, 6, 9, ...). He continues
+in this way, turning over every fourth coin, every fifth coin, and so on, up to every hundredth
+coin.</p>
+<p>Write a program that simulates this procedure and displays the indices of the coins that are 
+heads-up at the end. There should be exactly ten heads-up coins. Their indices follow an 
+interesting pattern. Can you explain why this pattern arises?</p>
+<hr />
+<p><strong>e. Median Score.</strong> Prompts the user for the number of exams and their scores, and outputs the 
+median score.</p>
+<details>
+<summary>Output 7.5.1e</summary>
+<div class="highlight"><pre><span></span><code>Enter number of exams: 5 
+Enter exam scores: 92 63 75 89 95 
+The median score is 89.
+</code></pre></div>
+</details>
+<p>Hint: store the values in an array and use <code>Arrays.sort</code>.</p>
+<hr />
+<p><strong>f. Median Score without Count.</strong> Modify a solution to the previous problem so that the user can 
+enter the scores without first having to specify how many there are. </p>
+<details>
+<summary>Output 7.5.1f</summary>
+<div class="highlight"><pre><span></span><code>Enter exam scores: 92 63 75 89 95 
+The median score is 89.
+</code></pre></div>
+</details>
+<p>Hint: read a line of text as a string and call <code>split</code> on it to obtain an array of strings. Each 
+string can be converted to an <code>int</code> using a static method of the <code>Integer</code> class.</p>
+<hr />
+<p><strong>g. Dinner Party.</strong> You're throwing a dinner party and the main course will consist of peas. The 
+dinner plates are arranged around a circular table. You quickly distribute the peas among the 
+plates, but when the guests are seated, it is discovered that some plates have more peas than 
+others. The following protocol will be used to ensure that each guest has the same number of peas. </p>
+<ol>
+<li>Any guest with an odd number of peas is given one additional pea. </li>
+<li>All guests simultaneously transfer half of their peas to the guest on their right. </li>
+<li>If all plates now have the same number of peas, dinner begins; otherwise, return to step 1.</li>
+</ol>
+<p>Figure 7.5.1g illustrates one round of the protocol. The vertical arrows between the first two 
+configurations show the additional peas given in step 1 of the protocol. The horizontal arrows in 
+the third configuration show the transfers made in step 2; for example, the third guest has 10 peas,
+transfers 5 to the right, and simultaneously receives 4 from the left, leaving 9 peas at the start
+of the next round. Remember, the guests are seated in a circle, so the transfers wrap around from 
+the last number in the output to the first. The fourth configuration shows the pea counts at the
+start of the next round.</p>
+<p>Figure 7.5.1g: <a href="../images/figure7.5.1g.png">One Round of the Protocol</a></p>
+<p>Write a program that prompts the user for the number of guests and the initial pea counts, and 
+outputs the pea counts after each round.</p>
+<details>
+<summary>Output 7.5.1g</summary>
+<div class="highlight"><pre><span></span><code>Enter number of guests: 6 
+Enter pea counts: 6 8 9 4 7 8 
+1.   6   8   9   4   7   8
+2.   7   7   9   7   6   8
+3.   8   8   9   9   7   7
+4.   8   8   9  10   9   8
+5.   8   8   9  10  10   9
+6.   9   8   9  10  10  10
+7.  10   9   9  10  10  10
+8.  10  10  10  10  10  10
+</code></pre></div>
+</details>
+<hr />
+<p><strong>h. Dinner Party Without Count.</strong> Modify a solution to the previous problem so that the user can 
+enter the pea counts without first specifying the number of guests. </p>
+<details>
+<summary>Output 7.5.1h</summary>
+<div class="highlight"><pre><span></span><code>Enter pea counts: 6 8 9 4 7 8 
+1.   6   8   9   4   7   8
+2.   7   7   9   7   6   8
+3.   8   8   9   9   7   7
+4.   8   8   9  10   9   8
+5.   8   8   9  10  10   9
+6.   9   8   9  10  10  10
+7.  10   9   9  10  10  10
+8.  10  10  10  10  10  10
+</code></pre></div>
+</details>
+<p>See the hint for <strong>Median Score without Count</strong> above.</p>
+<hr />
+<p><strong>i. Dinner Party Max-Min.</strong> In this version of the Dinner Party problem, a different protocol is 
+used to redistribute the peas. In each round, a guest with the maximum number of peas gives one to 
+a guest with the minimum number. </p>
+<details>
+<summary>Output 7.5.1i-1</summary>
+<div class="highlight"><pre><span></span><code>Enter pea counts: 6 8 9 4 7 8
+1.   6   8   9   4   7   8
+2.   6   8   8   5   7   8
+3.   6   7   8   6   7   8
+4.   7   7   7   6   7   8
+5.   7   7   7   7   7   7   
+</code></pre></div>
+</details>
+<p>In general, it might not be possible for everyone to end up with exactly the same number of peas, so 
+the goal is to reach a state in which the maximum and minimum differ by at most 1, as shown in the 
+following sample output.</p>
+<details>
+<summary>Output 7.5.1i-2</summary>
+<div class="highlight"><pre><span></span><code>Enter pea counts: 2 3 5 8 9
+1.   2   3   5   8   9   
+2.   3   3   5   8   8   
+3.   4   3   5   7   8   
+4.   4   4   5   7   7   
+5.   5   4   5   6   7   
+6.   5   5   5   6   6   
+</code></pre></div>
+</details>
+<hr />
+<p><strong>j. Bell Curve.</strong> This problem requires knowledge of elementary statistics. The <code>ThreadLocalRandom</code>
+class has been used throughout this book to generate uniformly distributed random numbers. When 
+simulating the roll of a die, for example, each outcome should be equally likely because this 
+models the behavior of physical dice. However, in the natural and social sciences, the <em>normal</em> 
+(or <em>Gaussian</em>) distribution is often a better model for observed data. Height and IQ, for example, 
+are not uniformly distributed in real populations. The average IQ in the United States is around 
+100, and most people have an IQ between 85 and 115; fewer than 1% of people are classified as 
+geniuses, with an IQ of 145 or higher.</p>
+<p>The <code>ThreadLocalRandom</code> class also provides the <code>nextGaussian</code> method, which generates normally 
+distributed floating-point numbers. The purpose of this exercise is to investigate its behavior 
+experimentally. Use <code>nextGaussian</code> to fill an array with one million values having a mean of 100 and 
+a standard deviation of 15 (representing IQ scores). Since <code>nextGaussian</code> returns normally 
+distributed values with a mean of 0 and a standard deviation of 1, the values must be shifted and 
+scaled appropriately.</p>
+<p>After filling the array, traverse it to compute the sample mean, sample standard deviation, and the
+percentages of values within one, two, and three standard deviations of the mean. The results 
+should approximate the well-known 68–95–99.7 rule for the normal distribution.</p>
+<details>
+<summary>Output 7.5.1j-1</summary>
+<div class="highlight"><pre><span></span><code>Mean: 100.014
+Standard deviation: 15.009
+Within 1 standard deviation: 66.608% 
+Within 2 standard deviations: 95.061% 
+Within 3 standard deviations: 99.698%
+</code></pre></div>
+</details>
+<details>
+<summary>Output 7.5.1j-2</summary>
+<div class="highlight"><pre><span></span><code>Mean: 99.987
+Standard deviation: 14.986
+Within 1 standard deviation: 66.605% 
+Within 2 standard deviations: 95.109% 
+Within 3 standard deviations: 99.704%
+</code></pre></div>
+</details>
+<hr />
+<p><strong>k. Numeronyms.</strong> A numeronym (nu-MER-o-nym) is an abbreviation formed by replacing part of a word 
+with a number. The first and last letters are retained, and the second letter is also retained if it 
+is not a vowel (a, e, i, o, u). The remaining letters are replaced by the number of deleted letters.
+For example:</p>
+<ul>
+<li>
+<p>ROBOT becomes R3T. The first and last letters are retained, and the three letters between them 
+are replaced by the number 3.</p>
+</li>
+<li>
+<p>DROID becomes DR2D. The first and last letters are retained, and the second letter (R) is also 
+retained because it is not a vowel. The two letters between DR and the final D are replaced by the 
+number 2.</p>
+</li>
+</ul>
+<p>The replacement is made only if the resulting abbreviation is shorter than the original word. Thus, 
+STAR remains STAR rather than becoming ST1R.</p>
+<p>Write a program that prompts the user for a line of text and outputs the numeronymic abbreviation of
+each word.</p>
+<details>
+<summary>Output 7.5.1k-1</summary>
+<div class="highlight"><pre><span></span><code>Enter text: thoughts meander like a restless wind inside a letter box
+th5s m5r l2e a r6s w2d in3e a l4r box
+</code></pre></div>
+</details>
+<p>Split the input text into an array of words (using the <code>String</code> method <code>split</code>) and pass each 
+word to a helper method that returns its numeronymic abbreviation.</p>
+<p>For an extra challenge, modify the program so that non-alphabetic characters are preserved in 
+the output and treated as separators between words. For example, twenty-seven should become 
+tw4y-s3n.</p>
+<details>
+<summary>Output 7.5.1k-2</summary>
+<div class="highlight"><pre><span></span><code>Enter text: It&#39;s a cutting-edge, next-generation, AI-powered system.
+It&#39;s a c5g-edge, n2t-g8n, AI-p5d sy3m.
+</code></pre></div>
+</details>
+<hr />
+<p><strong>l. Around the Sun Simplified.</strong> Rewrite a solution to Practice Problem 6.5.2f (Around the Sun) 
+using arrays to store circles, colors, and other values needed for the eight planets. Use loops to 
+eliminate repeated code and significantly simplify the original solution.</p>
+<hr />
+<p><strong>m. Faro Shuffle.</strong> A <a href="https://en.wikipedia.org/wiki/Faro_shuffle">Faro shuffle</a> is a 
+technique for shuffling an even number of cards. The top half of the deck is placed in one hand and
+the bottom half in the other. The cards from the two halves are then perfectly interleaved. If the 
+interleaving starts with the bottom half, it is called an <em>in-shuffle</em>. </p>
+<p>Figure 7.5.1m: <a href="../images/figure7.5.1m.png">Faro In-Shuffle</a></p>
+<p>Repeated in-shuffles eventually return any deck to its original order. Write a program that 
+determines how many in-shuffles are needed to return a deck to its original order for any even 
+number of cards entered by the user.</p>
+<details>
+<summary>Output 7.5.1m-1</summary>
+<div class="highlight"><pre><span></span><code>Number of cards: 8
+The deck will return to its original order after 6 in-shuffles. 
+</code></pre></div>
+</details>
+<details>
+<summary>Output 7.5.1m-2</summary>
+<div class="highlight"><pre><span></span><code>Number of cards: 51
+It must be an even number. Try again: 52
+The deck will return to its original order after 52 in-shuffles. 
+</code></pre></div>
+</details>
+<p>Faro shuffles are used in card tricks and have applications in the theory of parallel processing.</p>
+<h2 id="752-monte-carlo-simulations">7.5.2 Monte Carlo Simulations</h2>
+<p><strong>a. Fatal Fives.</strong> Simulates the game of Fatal Fives and displays a horizontal bar chart of the 
+estimated probabilities for each possible payout. The user rolls three dice, and the payout is 
+defined to be the sum of the numbers on the dice. However, fives do not count, and neither do any 
+rolls that follow a five. For example, the payout for 3-4-2 is $9 and the payout for 3-5-6 is $3.</p>
+<details>
+<summary>Output 7.5.2a</summary>
+<div class="highlight"><pre><span></span><code> 0 *****************
+ 1 ***
+ 2 ***
+ 3 ****
+ 4 ******
+ 5 *****
+ 6 *********
+ 7 *******
+ 8 ********
+ 9 ********
+10 ********
+11 *******
+12 *****
+13 ****
+14 ***
+15 *
+16 *
+17 .
+18 .
+</code></pre></div>
+</details>
+<p>The first line corresponds to a payout of $0. The estimated probability of this outcome is 16.6%, 
+which rounds (<code>Math.round</code>) to 17 asterisks. A dot indicates that the estimated probability 
+rounds to zero asterisks.</p>
+<hr />
+<p><strong>b. Fatal Fives Vertical.</strong> Modify a solution to the previous problem so that the bar chart is 
+displayed vertically, with the payout values along the bottom and the asterisks stacked in columns 
+above them.</p>
+<details>
+<summary>Output 7.5.2b</summary>
+<div class="highlight"><pre><span></span><code>*                                                                           
+*                                                                           
+*                                                                           
+*                                                                           
+*                                                                           
+*                                                                           
+*                                                                           
+*                                                                           
+*                       *                                                   
+*                       *       *   *   *                                   
+*                       *   *   *   *   *   *                               
+*               *       *   *   *   *   *   *                               
+*               *   *   *   *   *   *   *   *   *                           
+*           *   *   *   *   *   *   *   *   *   *   *                       
+*   *   *   *   *   *   *   *   *   *   *   *   *   *   *                   
+*   *   *   *   *   *   *   *   *   *   *   *   *   *   *                   
+*   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *           
+0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18   
+</code></pre></div>
+</details>
+<hr />
+<p><strong>c. The Long Run.</strong> Prompts the user for the number of coins to flip and estimates the expected 
+length of the longest run. A run is a maximal sequence of consecutive heads or consecutive tails.</p>
+<details>
+<summary>Output 7.5.2c-1</summary>
+<div class="highlight"><pre><span></span><code>How many coin flips: 50
+Expected length of longest run: 5.98
+</code></pre></div>
+</details>
+<details>
+<summary>Output 7.5.2c-2</summary>
+<div class="highlight"><pre><span></span><code>How many coin flips: 500
+Expected length of longest run: 9.30
+</code></pre></div>
+</details>
+<p>In each simulation, fill a <code>boolean</code> array with random values and traverse it to determine the length
+of the longest run. For an extra challenge, solve the problem without using an array.</p>
+<hr />
+<p><strong>d. Everybody Has One.</strong> Prompts the user for a number of bins and estimates the expected number of 
+balls that must be thrown at random into the bins before every bin contains at least one ball.</p>
+<details>
+<summary>Output 7.5.2d-1</summary>
+<div class="highlight"><pre><span></span><code>How many bins: 10
+Throwing balls until every bin contains one. 
+Expected number of balls: 29.28
+</code></pre></div>
+</details>
+<details>
+<summary>Output 7.5.2d-2</summary>
+<div class="highlight"><pre><span></span><code>How many bins: 25
+Throwing balls until every bin contains one... 
+Expected number of balls: 95.35
+</code></pre></div>
+</details>
+<p>This simulation models the famous
+<a href="https://en.wikipedia.org/wiki/Coupon_collector%27s_problem">Coupon Collector's Problem</a>.</p>
+<hr />
+<p><strong>e. Maximum Load.</strong> Estimates the expected maximum number of balls in any bin when a user-specified 
+number of balls are thrown at random into a user-specified number of bins.</p>
+<details>
+<summary>Output 7.5.2e-1</summary>
+<div class="highlight"><pre><span></span><code>Enter number of balls and number of bins: 25 10 
+Simulating 10,000,000 trials of throwing 25 balls into 10 bins...
+Expected maximum load: 5.17
+</code></pre></div>
+</details>
+<details>
+<summary>Output 7.5.2e-2</summary>
+<div class="highlight"><pre><span></span><code>Enter number of balls and number of bins: 50 10 
+Simulating 10,000,000 trials of throwing 50 balls into 10 bins...
+Expected maximum load: 8.69
+</code></pre></div>
+</details>
+<hr />
+<p><strong>f. Target Load.</strong> Estimates the expected number of balls that must be thrown at random into a 
+user-specified number of bins before one bin contains a user-specified number of balls.</p>
+<details>
+<summary>Output 7.5.2f-1</summary>
+<div class="highlight"><pre><span></span><code>Enter number of bins and target load: 10 5 
+Simulating 10,000,000 trials of throwing balls into 10 bins before one bin contains 5 balls... 
+Expected number of balls: 21.86
+</code></pre></div>
+</details>
+<details>
+<summary>Output 7.5.2f-2</summary>
+<div class="highlight"><pre><span></span><code>Enter number of bins and target load: 40 10 
+Simulating 10,000,000 trials of throwing balls into 40 bins before one bin contains 10 balls...
+Expected number of balls: 179.27
+</code></pre></div>
+</details>
+<hr />
+<p><strong>g. Yahtzee.</strong> In the game of Yahtzee, a player rolls five dice and may choose some of them to roll 
+a second or third time. The goal is to obtain various scoring combinations. Write a Monte Carlo 
+simulation to estimate the probability of each of the following outcomes on a single roll.</p>
+<ul>
+<li>Yahtzee: all five dice show the same number.</li>
+<li>Large Straight: five consecutive numbers (12345 or 23456).</li>
+<li>Small Straight: four consecutive numbers among the five dice (1234, 2345, or 3456).</li>
+<li>Full House: three dice show one number and the other two dice show a different number (for 
+  example, 22555 or 44466).</li>
+<li>Four of a Kind: four dice show the same number.</li>
+<li>Three of a Kind: three dice show the same number.</li>
+</ul>
+<details>
+<summary>Partial Output 7.5.2g</summary>
+<div class="highlight"><pre><span></span><code>Yahtzee: 0.08%
+Large Straight: 3.09% 
+Small Straight: 15.45% 
+Full House: 
+Four of a Kind: 
+Three of a Kind: 
+</code></pre></div>
+</details>
+<p>Each trial consists of filling an array with five random dice values and checking which outcomes 
+occur. Implement a separate helper method for each outcome. The logic is much simpler if the array 
+is sorted first (use <code>Arrays.sort</code>).</p>
+<hr />
+<p><strong>h. Waiting for Massage Extended.</strong> Modify Listing 6.3.5 (Waiting for Massage) so that a 
+user-specified number of massage therapists can work simultaneously. Customers wait in a single line 
+for the next available therapist. Output the expected average waiting time.</p>
+<details>
+<summary>Output 7.5.2h</summary>
+<div class="highlight"><pre><span></span><code>Number of massage therapists: 3 
+Time for each massage (in minutes): 10
+Average time between arrivals (in minutes): 5
+Period of operation (in minutes): 120
+
+Simulating 1,000,000 operational periods...
+Expected average waiting time: 1:17
+</code></pre></div>
+</details>
+<p>Use an array to keep track of the time remaining for each massage currently in progress.</p>
+<h2 id="753-array-lists">7.5.3 Array Lists</h2>
+<p><strong>a. Random Anagram Redux.</strong> Rewrite a solution to Practice Problem 7.5.1b (Random Anagram) using
+an array list instead of an array. Use the static <code>Collections.shuffle</code> method to shuffle the 
+contents.</p>
+<hr />
+<p><strong>b. Distinct Random Numbers Redux.</strong> Rewrite a solution to Practice Problem 7.5.1c (Distinct Random
+Numbers) using an array list instead of an array. Fill the list with the non-negative integers less 
+than <em>n</em>, shuffle it using <code>Collections.shuffle</code>, repeatedly remove the last element until only <em>k</em> 
+elements remain, and then sort the result using <code>Collections.sort</code>.</p>
+<hr />
+<p><strong>c. Towers of Hanoi.</strong> Three tall pegs stand in the courtyard of a monastery. Sixty-four disks 
+are stacked on the first peg in size order from the largest on the bottom to the smallest on the 
+top. The monks want to move the entire stack (or tower) from the first peg to the second, using the
+third for temporary storage as needed, but the disks can only be moved one at a time. Specifically, 
+a disk can be transferred from the top of one stack to the top of another, or to an empty peg, but 
+size order must be maintained: a disk can never be placed on top of a smaller one. </p>
+<p>It was foretold that once the monks accomplish their task, the world will end. The prophecy is
+a safe one: even if the monks could move one disk every second, the sun would burn out long before
+they could complete the task. In general, the minimum number of moves required for a tower of <em>n</em> 
+disks is 2<sup><em>n</em></sup> − 1. For <em>n</em> = 64, that amounts to over 500 billion years at a rate of
+one move per second. With only 3 disks, however, the puzzle can be solved in just seven moves.</p>
+<p>Write a program that presents the 
+<a href="https://en.wikipedia.org/wiki/Tower_of_Hanoi">Towers of Hanoi</a> as a puzzle to be solved
+with a number of disks specified by the user. Let consecutive integers represent the disks in order 
+of size, and use three array lists to represent the towers.</p>
+<details>
+<summary>Output 7.5.3c</summary>
+<div class="highlight"><pre><span></span><code>How many disks? 3 
+Tower A: 3 2 1 
+Tower B: 
+Tower C:
+
+Enter move (from to): A B 
+Tower A: 3 2 
+Tower B: 1 
+Tower C:
+
+Enter move (from to): A C 
+Tower A: 3 
+Tower B: 1 
+Tower C: 2
+
+Enter move (from to): B C 
+Tower A: 3 
+Tower B: 
+Tower C: 2 1
+
+Enter move (from to): A B 
+Tower A: 
+Tower B: 3 
+Tower C: 2 1
+
+Enter move (from to): C A 
+Tower A: 1 
+Tower B: 3 
+Tower C: 2
+
+Enter move (from to): C B 
+Tower A: 1 
+Tower B: 3 2 
+Tower C:
+
+Enter move (from to): A B 
+Tower A: 
+Tower B: 3 2 1 
+Tower C:
+
+You solved the puzzle in 7 moves.
+</code></pre></div>
+</details>
+<p>The program should reject invalid moves by displaying an appropriate error message and prompting the 
+user to try again.</p>
+<hr />
+<p><strong>d. FIFO Pager.</strong> A program's code and data are organized into blocks called <em>pages</em>. When a 
+program executes in a virtual memory environment, some of its pages reside in main memory while 
+the rest are stored on disk. If the program attempts to access a page that is not currently in 
+memory, a <em>page fault</em> occurs. The operating system then loads the requested page into memory. 
+However, because the number of pages a program may keep in memory is limited, loading a new page 
+may require another page to be removed first.</p>
+<p>How should the memory manager decide which page to remove? Ideally, the policy should minimize 
+the number of page faults. This problem explores a simple (but not very good) replacement policy. 
+Two better approaches are explored in the following problems.</p>
+<p>The <em>first in, first out</em> (FIFO) replacement policy selects among those pages currently in memory
+the one that entered memory first. To see how this works, suppose the page limit is three and 
+consider the following sequence of requests: (5, 3, 6, 0, 5, 6, 4, 3, 6, 3). Initially, none of the
+program’s pages are in memory, so each of the first three requests (5, 3, 6)  generates a page 
+fault. The next request, 0, also causes a page fault, and to make room for it, page 5 will be 
+swapped out since it was loaded into memory before 3 and 6 were. </p>
+<p>Write a program that prompts the user for the page limit and a sequence of page requests. After 
+each request is satisfied, output the pages currently in memory in FIFO order, appending an 
+asterisk to indicate a page fault. Use an array list to keep track of the pages in memory.</p>
+<details>
+<summary>Output 7.5.3d-1</summary>
+<div class="highlight"><pre><span></span><code>Page limit: 3 
+Page requests: 5 3 6 0 5 6 4 3 6 
+FIFO Page Replacement Simulation 
+5: 5 *
+3: 5 3 *
+6: 5 3 6 *
+0: 3 6 0 *
+5: 6 0 5 *
+6: 6 0 5 
+4: 0 5 4 *
+3: 5 4 3 *
+6: 4 3 6 *
+</code></pre></div>
+</details>
+<details>
+<summary>Output 7.5.3d-2</summary>
+<div class="highlight"><pre><span></span><code>Page limit: 4
+Page requests: 5 3 6 0 5 6 4 3 6
+FIFO Page Replacement Simulation
+5: 5 *
+3: 5 3 *
+6: 5 3 6 *
+0: 5 3 6 0 *
+5: 5 3 6 0 
+6: 5 3 6 0 
+4: 3 6 0 4 *
+3: 3 6 0 4 
+6: 3 6 0 4 
+</code></pre></div>
+</details>
+<p>Many online page replacement simulators are available and can be used to test the program with
+additional page request sequences and page limits.</p>
+<hr />
+<p><strong>e. LRU Pager.</strong> Extend a solution to the previous problem to also implement <em>least recently used</em> 
+(LRU) replacement. By this policy, the page to be swapped out is the one that was requested least
+recently. This generally produces fewer page faults than FIFO.</p>
+<details>
+<summary>Output 7.5.3e</summary>
+<div class="highlight"><pre><span></span><code>Page limit: 3
+Page requests: 5 3 6 0 5 6 4 3 6
+FIFO Page Replacement Simulation
+5: 5 *
+3: 5 3 *
+6: 5 3 6 *
+0: 3 6 0 *
+5: 6 0 5 *
+6: 6 0 5 
+4: 0 5 4 *
+3: 5 4 3 *
+6: 4 3 6 *
+
+LRU Page Replacement Simulation
+5: 5 *
+3: 5 3 *
+6: 5 3 6 *
+0: 3 6 0 *
+5: 6 0 5 *
+6: 0 5 6 
+4: 5 6 4 *
+3: 6 4 3 *
+6: 4 3 6 
+</code></pre></div>
+</details>
+<p>Compare the seven page faults produced by LRU with the eight produced by FIFO using the same 
+page request sequence and page limit.</p>
+<hr />
+<p><strong>f. OPT Pager.</strong> Extend a solution to the previous problem to also implement optimal (OPT) 
+replacement. By this policy, the page to be swapped out is the one whose next use lies 
+furthest in the future. This policy minimizes the number of page faults, but it cannot be used in 
+practice because there is no way to predict future page requests.</p>
+<details>
+<summary>Output 7.5.3f</summary>
+<div class="highlight"><pre><span></span><code>Page limit: 3
+Page requests: 5 3 6 0 5 6 4 3 6
+FIFO Page Replacement Simulation
+5: 5 *
+3: 5 3 *
+6: 5 3 6 *
+0: 3 6 0 *
+5: 6 0 5 *
+6: 6 0 5
+4: 0 5 4 *
+3: 5 4 3 *
+6: 4 3 6 *
+
+LRU Page Replacement Simulation
+5: 5 *
+3: 5 3 *
+6: 5 3 6 *
+0: 3 6 0 *
+5: 6 0 5 *
+6: 0 5 6
+4: 5 6 4 *
+3: 6 4 3 *
+6: 4 3 6
+
+OPT Page Replacement Simulation
+5: 5 *
+3: 5 3 *
+6: 5 3 6 *
+0: 5 6 0 *
+5: 5 6 0
+6: 5 6 0
+4: 6 0 4 *
+3: 6 4 3 *
+6: 6 4 3
+</code></pre></div>
+</details>
+<h2 id="754-two-dimensional-arrays">7.5.4 Two-Dimensional Arrays</h2>
+<p><strong>a. Text Square.</strong>  Prompts the user for a line of text and writes it clockwise around the 
+perimeter of a square. The side length is the smallest possible that accommodates all the characters 
+in the text.</p>
+<details>
+<summary>Output 7.5.4a-1</summary>
+<div class="highlight"><pre><span></span><code>Enter text: This R2 unit has a bad motivator!
+
+This R2 un
+         i
+         t
+
+!        h
+r        a
+o        s
+t         
+a        a
+vitom dab
+</code></pre></div>
+</details>
+<details>
+<summary>Output 7.5.4a-2</summary>
+<div class="highlight"><pre><span></span><code>Enter text: What a piece of junk.
+
+What a
+      p
+      i
+      e
+.     c
+k     e
+nuj fo
+</code></pre></div>
+</details>
+<p>Use a 2D array to represent the square. Simulate a point moving clockwise around its perimeter, 
+placing the next input character at each position.</p>
+<hr />
+<p><strong>b. Latin Square Failure.</strong> A Latin square of order <em>n</em> is an <em>n</em> × <em>n</em> grid in which each row and 
+each column contains the first <em>n</em> letters of the alphabet. Here are examples for <em>n</em> = 3 and <em>n</em> = 4.</p>
+<div class="highlight"><pre><span></span><code>ABC         CBAD
+CAB         BADC
+BCA         ADCB
+            DCAB
+</code></pre></div>
+<p>One possible construction method begins with a specified letter in the upper-left corner and fills 
+the grid row by row, left to right within each row. At each position, the least letter that has not 
+already appeared in the current row or column is chosen. For example, this method constructs the 
+following Latin square of order 4 starting with the letter B:</p>
+<div class="highlight"><pre><span></span><code>BACD 
+ABDC 
+CDAB 
+DCBA
+</code></pre></div>
+<p>Unfortunately, the method does not always succeed. Starting with the letter C, the construction 
+reaches a point at which no letter can be placed in the final position of the second row:</p>
+<div class="highlight"><pre><span></span><code>CABD 
+ABC
+</code></pre></div>
+<p>Write a program that prompts the user for the order and starting letter, and outputs the 
+construction up to the point of failure. If the construction succeeds, output the completed Latin 
+square.</p>
+<details>
+<summary>Output 7.5.4b-1</summary>
+<div class="highlight"><pre><span></span><code>Enter order and starting letter: 6 A
+A B C D E F
+B A D C F E
+C D A B
+</code></pre></div>
+</details>
+<details>
+<summary>Output 7.5.4b-2</summary>
+<div class="highlight"><pre><span></span><code>Enter order and starting letter: 4 B
+B A C D
+A B D C
+C D A B
+D C B A
+</code></pre></div>
+</details>
+<hr />
+<p><strong>c. Random Walks.</strong> Draws multiple random walks (Section 6.3.2) from the center of a square to 
+its perimeter. Each walk is displayed in a different color. </p>
+<details>
+<summary>Output 7.5.4c-1</summary>
+<p><img alt="Output 7.5.4c-1 – Random Walks" src="../images/output7.5.4c-1.png" /></p>
+</details>
+<details>
+<summary>Output 7.5.4c-2</summary>
+<p><img alt="Output 7.5.4c-2 – Random Walks" src="../images/output7.5.4c-2.png" /></p>
+</details>
+<p>Use a 2D array to store the color at each position. Blend the colors of intersecting walks using 
+the <code>Color</code> method <code>interpolate</code>. The number of walks is inferred from the size of the colors array 
+(five in the program used to generate the sample output above).</p>
+<hr />
+<p><strong>d. Lights Out.</strong> The game of <a href="https://en.wikipedia.org/wiki/Lights_Out_(game)">Lights Out</a>
+is played on a 2D grid. Each cell contains a light that is either on or off. Initially, some of the 
+lights are on, and the goal is to turn them all off. Toggling a light also toggles the lights in the
+neighboring cells (two cells are neighbors if they share an edge). </p>
+<p>Write a console application that enables the user to play the game.</p>
+<details>
+<summary>Output 7.5.4d</summary>
+<div class="highlight"><pre><span></span><code>Enter grid size: 6
+
+   0  1  2  3  4  5  
+0  .  .  #  #  .  .
+1  .  .  .  .  #  #
+2  .  .  .  .  #  .
+3  #  .  .  .  .  #
+4  .  #  .  .  .  #
+5  .  #  .  #  #  .
+
+1. Enter your move (row col): 5 0
+
+   0  1  2  3  4  5  
+0  .  .  #  #  .  .
+1  .  .  .  .  #  #
+2  .  .  .  .  #  .
+3  #  .  .  .  .  #
+4  #  #  .  .  .  #
+5  #  .  .  #  #  .
+
+2. Enter your move (row col): 4 0
+
+   0  1  2  3  4  5  
+0  .  .  #  #  .  .
+1  .  .  .  .  #  #
+2  .  .  .  .  #  .
+3  .  .  .  .  .  #
+4  .  .  .  .  .  #
+5  .  .  .  #  #  .
+
+3. Enter your move (row col): 5 4
+
+   0  1  2  3  4  5  
+0  .  .  #  #  .  .
+1  .  .  .  .  #  #
+2  .  .  .  .  #  .
+3  .  .  .  .  .  #
+4  .  .  .  .  #  #
+5  .  .  .  .  .  #
+
+4. Enter your move (row col): 4 5
+
+   0  1  2  3  4  5  
+0  .  .  #  #  .  .
+1  .  .  .  .  #  #
+2  .  .  .  .  #  .
+3  .  .  .  .  .  .
+4  .  .  .  .  .  .
+5  .  .  .  .  .  .
+
+5. Enter your move (row col): 0 3
+
+   0  1  2  3  4  5  
+0  .  .  .  .  #  .
+1  .  .  .  #  #  #
+2  .  .  .  .  #  .
+3  .  .  .  .  .  .
+4  .  .  .  .  .  .
+5  .  .  .  .  .  .
+
+6. Enter your move (row col): 1 4
+
+   0  1  2  3  4  5  
+0  .  .  .  .  .  .
+1  .  .  .  .  .  .
+2  .  .  .  .  .  .
+3  .  .  .  .  .  .
+4  .  .  .  .  .  .
+5  .  .  .  .  .  .
+
+LIGHTS OUT!
+</code></pre></div>
+</details>
+<p>Do not initialize the grid by independently turning each light on or off at random, since the 
+resulting position may not be solvable. Instead, begin with all lights off and perform a series of 
+legal moves at randomly selected positions. Repeating those same moves in reverse order will return 
+the grid to the winning position, so every generated puzzle is guaranteed to be solvable.</p>
+<p>Implement helper methods to toggle a light and its neighbors, display the grid, and determine 
+whether all the lights are out.</p>
+<hr />
+<p><strong>e. Rainbow Coloring.</strong>  A 
+<a href="https://www.quantamagazine.org/mathematicians-prove-ringels-graph-theory-conjecture-20200219/">rainbow coloring</a>
+consists of dots evenly spaced around a circle, with each pair of dots connected by a line segment 
+and all line segments assigned colors according to the separation of their endpoints. The following 
+figures show partial rainbow colorings with 16 dots, displaying all line segments connecting pairs 
+of dots with separations 1, 2, and 3.</p>
+<details>
+<summary>Figure 7.5.4e-1: Partial rainbow coloring (separation 1)</summary>
+<p><img alt="Separation 1" src="../images/output7.5.4e-1.png" /></p>
+</details>
+<details>
+<summary>Figure 7.5.4e-2: Partial rainbow coloring (separation 2)</summary>
+<p><img alt="Separation 2" src="../images/output7.5.4e-2.png" /></p>
+</details>
+<details>
+<summary>Figure 7.5.4e-3: Partial rainbow coloring (separation 3)</summary>
+<p><img alt="Separation 3" src="../images/output7.5.4e-3.png" /></p>
+</details>
+<p>If the center of the circle is (<em>x</em>, <em>y</em>) and its radius is <em>r</em>, the coordinates of the <em>i</em>-th dot 
+are <span class="arithmatex">\((x + r\cos(i \theta),\; y + r\sin(i \theta)),\)</span> where <em>θ</em> = 2π/<em>n</em> and <em>n</em> is the number of 
+dots.</p>
+<p>Write a JavaFX application that displays a complete rainbow coloring with 16 dots. Assign a randomly 
+generated color to each separation between pairs of dots and use that color for the corresponding 
+line segments.</p>
+<details>
+<summary>Output 7.5.4e</summary>
+<p><img alt="Output 7.5.4e – Rainbow Coloring" src="../images/output7.5.4e-4.png" /></p>
+</details>
+<p>As an additional feature, prompt the user to enter the number of dots in a dialog box created with 
+the <code>TextInputDialog</code> class.</p>
+<details>
+<summary>Dialog Box</summary>
+<p><img alt="Dialog Box" src="../images/output7.5.4e-5.png" /></p>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      A derivative of Drue Coles' <a href="https://drue-coles.github.io/cmsc-120/">Java for CMSC 120</a>, prepared by Artem Pelenitsyn. Both are dedicated to the public domain under CC0 1.0.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["toc.hide"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
