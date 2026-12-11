@@ -1,5 +1,3 @@
-package chap05.sect3;
-
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
@@ -10,32 +8,29 @@ import java.util.concurrent.ThreadLocalRandom;
  * @author Drue Coles
  * @version 2.0 - uses if-else chain
  */
-public class ComeOutRoll {
+void main() {
+   ThreadLocalRandom rand = ThreadLocalRandom.current();
+   int die1 = rand.nextInt(1, 7);
+   int die2 = rand.nextInt(1, 7);
+   final int comeOutRoll = die1 + die2;
 
-   public static void main(String[] args) {
-      ThreadLocalRandom rand = ThreadLocalRandom.current();
-      int die1 = rand.nextInt(1, 7);
-      int die2 = rand.nextInt(1, 7);
-      final int comeOutRoll = die1 + die2;
+   IO.println("You rolled %d + %d = %d. ".formatted(die1, die2, comeOutRoll));
 
-      System.out.printf("You rolled %d + %d = %d. %n", die1, die2, comeOutRoll);
+   final String winMessage = "Natural. You win.";
+   final String loseMessage = "Craps. You lose.";
+   final String continueMessage = "The game continues";
 
-      final String winMessage = "Natural. You win.";
-      final String loseMessage = "Craps. You lose.";
-      final String continueMessage = "The game continues";
-
-      if (comeOutRoll == 7) {
-         System.out.println(winMessage);
-      } else if (comeOutRoll == 11) {
-         System.out.println(winMessage);
-      } else if (comeOutRoll == 2) {
-         System.out.println(loseMessage);
-      } else if (comeOutRoll == 3) {
-         System.out.println(loseMessage);
-      } else if (comeOutRoll == 12) {
-         System.out.println(loseMessage);
-      } else {
-         System.out.println(continueMessage);
-      }
+   if (comeOutRoll == 7) {
+      IO.println(winMessage);
+   } else if (comeOutRoll == 11) {
+      IO.println(winMessage);
+   } else if (comeOutRoll == 2) {
+      IO.println(loseMessage);
+   } else if (comeOutRoll == 3) {
+      IO.println(loseMessage);
+   } else if (comeOutRoll == 12) {
+      IO.println(loseMessage);
+   } else {
+      IO.println(continueMessage);
    }
 }

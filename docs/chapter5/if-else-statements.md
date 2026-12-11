@@ -19,7 +19,7 @@ Listing 5.3.1 uses an `if`-`else` statement to simulate a coin flip. A random de
 calling `nextBoolean` from the `ThreadLocalRandom` class, which returns `true` or `false` with equal 
 probability. The second coin flip uses Java's ternary `if`-`else` operator, discussed below.
 
-#### Listing 5.3.1 - [CoinFlip.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap05/sect3/CoinFlip.java)
+#### Listing 5.3.1 - [CoinFlip.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap05/sect3/CoinFlip.java)
 ``` java title="CoinFlip.java"
 --8<-- "code/src/chap05/sect3/CoinFlip.java"
 ```
@@ -37,9 +37,9 @@ to simulate a biased coin flip, one that has a 75% chance of coming up heads.
 
 ```java
 if (rand.nextDouble() < bias) { 
-    System.out.println("HEADS");
+    IO.println("HEADS");
 } else { 
-    System.out.println("TAILS"); 
+    IO.println("TAILS"); 
 }
 ```
 
@@ -56,7 +56,7 @@ If *E* is `true`, the entire expression evaluates to *E1*; otherwise it evaluate
 code fragment shows two concrete examples of the conditional operator in action. 
 
 ```java
-System.out.println(x > y ? x : y); 
+IO.println(x > y ? x : y); 
 String coin = rand.nextBoolean() ? "HEADS": "TAILS";
 ```
 
@@ -70,7 +70,7 @@ An **`if`-`else` chain** is a sequence of nested `if`-`else` statements used for
 Listing 5.3.3 is a revised version of Listing 5.2.1 (ComeOutRoll) that uses an `if`-`else` chain to 
 simplify the code.
 
-#### Listing 5.3.3 - [ComeOutRoll.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap05/sect3/ComeOutRoll.java)
+#### Listing 5.3.3 - [ComeOutRoll.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap05/sect3/ComeOutRoll.java)
 ``` java title="ComeOutRoll.java"
 --8<-- "code/src/chap05/sect3/ComeOutRoll.java"
 ```
@@ -82,21 +82,21 @@ execution continues with the nested `if`-`else` structure to check for the other
 
 ```java
 if (comeOutRoll == 7) {
-   System.out.println(winMessage); 
+   IO.println(winMessage); 
 } else {
    if (comeOutRoll == 11) {
-      System.out.println(winMessage);
+      IO.println(winMessage);
    } else {
       if (comeOutRoll == 2) {
-         System.out.println(loseMessage);
+         IO.println(loseMessage);
       } else {
          if (comeOutRoll == 3) {
-            System.out.println(loseMessage);
+            IO.println(loseMessage);
          } else {
             if (comeOutRoll == 12) {
-               System.out.println(loseMessage);
+               IO.println(loseMessage);
             } else {
-               System.out.println(continueMessage);
+               IO.println(continueMessage);
             }
          }
       }

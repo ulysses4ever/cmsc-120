@@ -1,5 +1,3 @@
-package chap05.sect5;
-
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.time.temporal.ChronoUnit;
@@ -10,25 +8,22 @@ import java.util.Scanner;
  *
  * @author Drue Coles
  */
-public class FutureDate {
+void main() {
+   IO.print("Enter a future date (MM DD YYYY): ");
+   Scanner in = new Scanner(System.in);
+   int month = in.nextInt();
+   int day = in.nextInt();
+   int year = in.nextInt();
 
-   public static void main(String[] args) {
-      System.out.print("Enter a future date (MM DD YYYY): ");
-      Scanner in = new Scanner(System.in);
-      int month = in.nextInt();
-      int day = in.nextInt();
-      int year = in.nextInt();
+   LocalDate futureDate = LocalDate.of(year, month, day);
+   LocalDate today = LocalDate.now();
 
-      LocalDate futureDate = LocalDate.of(year, month, day);
-      LocalDate today = LocalDate.now();
-
-      if (!futureDate.isAfter(today)) {
-         System.out.println("That is not a future date. Goodbye.");
-         return;
-      }
-
-      long daysUntil = ChronoUnit.DAYS.between(today, futureDate);
-      DateTimeFormatter f = DateTimeFormatter.ofPattern("EEEE, MMMM dd, yyyy");
-      System.out.printf("%,d days until %s. %n", daysUntil, f.format(futureDate));
+   if (!futureDate.isAfter(today)) {
+      IO.println("That is not a future date. Goodbye.");
+      return;
    }
+
+   long daysUntil = ChronoUnit.DAYS.between(today, futureDate);
+   DateTimeFormatter f = DateTimeFormatter.ofPattern("EEEE, MMMM dd, yyyy");
+   IO.println("%,d days until %s. ".formatted(daysUntil, f.format(futureDate)));
 }

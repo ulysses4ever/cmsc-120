@@ -1,5 +1,3 @@
-package chap05.sect2;
-
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
@@ -9,36 +7,33 @@ import java.util.concurrent.ThreadLocalRandom;
  * 
  * @author Drue Coles
  */
-public class ComeOutRoll {
+void main() {
+   ThreadLocalRandom rand = ThreadLocalRandom.current();
+   int die1 = rand.nextInt(1, 7);
+   int die2 = rand.nextInt(1, 7);
+   final int comeOutRoll = die1 + die2;
 
-   public static void main(String[] args) {
-      ThreadLocalRandom rand = ThreadLocalRandom.current();
-      int die1 = rand.nextInt(1, 7);
-      int die2 = rand.nextInt(1, 7);
-      final int comeOutRoll = die1 + die2;
+   IO.println("You rolled %d + %d = %d. ".formatted(die1, die2, comeOutRoll));
 
-      System.out.printf("You rolled %d + %d = %d. %n", die1, die2, comeOutRoll);
+   final String winMessage = "Natural. You win.";
+   final String loseMessage = "Craps. You lose.";
+   String result = "The game continues."; // provisional
 
-      final String winMessage = "Natural. You win.";
-      final String loseMessage = "Craps. You lose.";
-      String result = "The game continues."; // provisional
-
-      // each condition is tested independently
-      if (comeOutRoll == 7) {
-         result = winMessage;
-      }
-      if (comeOutRoll == 11) {
-         result = winMessage;
-      }
-      if (comeOutRoll == 2) {
-         result = loseMessage;
-      }
-      if (comeOutRoll == 3) {
-         result = loseMessage;
-      }
-      if (comeOutRoll == 12) {
-         result = loseMessage;
-      }
-      System.out.println(result);
+   // each condition is tested independently
+   if (comeOutRoll == 7) {
+      result = winMessage;
    }
+   if (comeOutRoll == 11) {
+      result = winMessage;
+   }
+   if (comeOutRoll == 2) {
+      result = loseMessage;
+   }
+   if (comeOutRoll == 3) {
+      result = loseMessage;
+   }
+   if (comeOutRoll == 12) {
+      result = loseMessage;
+   }
+   IO.println(result);
 }

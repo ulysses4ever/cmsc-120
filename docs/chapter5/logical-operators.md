@@ -25,7 +25,7 @@ at least one of its operands is `true`. The `|` character is called the **pipe s
 Listing 5.5.1 shows the most succinct version of `ComeOutRoll` using logical OR to combine the 
 winning conditions into a single expression and likewise for the losing conditions.
 
-#### Listing 5.5.1 - [ComeOutRoll.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap05/sect5/ComeOutRoll.java)
+#### Listing 5.5.1 - [ComeOutRoll.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap05/sect5/ComeOutRoll.java)
 
 Be careful to type the pipe symbol twice when writing logical OR. A single pipe is also a valid Java 
 operator, one of the *bitwise* operators, which are not covered in this book. Although `x | y` and 
@@ -44,16 +44,16 @@ A grade might be calculated using `if`-`else` statements as follows.
 
 ```java
 if (avg2 >= 90) {
-   System.out.println("PASS"); 
+   IO.println("PASS"); 
 }
 else if (avg3 >= 80) {
    if (min >= 70) {
-      System.out.println("PASS"); 
+      IO.println("PASS"); 
    } else { 
-       System.out.println("FAIL"); 
+       IO.println("FAIL"); 
    } 
 } else { 
-    System.out.println("FAIL"); 
+    IO.println("FAIL"); 
 } 
 ```
 
@@ -63,16 +63,16 @@ using logical OR to form a single condition, and the nested `if` statements can 
 
 ```java
 if (avg2 >= 90 || avg3 >= 80 && min >= 70) { 
-    System.out.println("PASS");
+    IO.println("PASS");
 } else { 
-    System.out.println("FAIL"); 
+    IO.println("FAIL"); 
 }
 ```
 
 Listing 5.5.2 is a complete program that prompts the user for three exam scores, checks the 
 validity of the input, and calculates the PASS/FAIL grade according to the rule described above.
 
-#### Listing 5.5.2 - [PassOrFail.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap05/sect5/PassOrFail.java)
+#### Listing 5.5.2 - [PassOrFail.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap05/sect5/PassOrFail.java)
 ```java title="PassOrFail.java"
 --8<-- "code/src/chap05/sect5/PassOrFail.java"
 ```
@@ -173,7 +173,7 @@ input date is not in the future. If so, the program displays an error message an
 returning from the main method. On the other hand, if the input is valid, the program outputs the 
 number of days remaining until the future date.
 
-#### Listing 5.5.3 - [FutureDate.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap05/sect5/FutureDate.java)
+#### Listing 5.5.3 - [FutureDate.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap05/sect5/FutureDate.java)
 ```java title="FutureDate.java"
 --8<-- "code/src/chap05/sect5/FutureDate.java"
 ```

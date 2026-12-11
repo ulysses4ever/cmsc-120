@@ -25,7 +25,7 @@ branch is optional.
 Listing 5.4.1 revisits the Craps example from Sections 5.2 and 5.3, using a `switch` statement 
 instead of an `if`-`else` chain to determine the output with less code and equal clarity.
 
-#### Listing 5.4.1 - [ComeOutRoll.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap05/sect4/ComeOutRoll.java)
+#### Listing 5.4.1 - [ComeOutRoll.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap05/sect4/ComeOutRoll.java)
 ```java title="ComeOutRoll.java"
 --8<-- "code/src/chap05/sect4/ComeOutRoll.java"
 ```
