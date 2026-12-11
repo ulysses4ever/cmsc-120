@@ -16,7 +16,7 @@ Each explicit creation of an object in Listing 3.2.1 follows the same pattern at
 allocates memory for the object, the specified constructor is executed, and a reference to the 
 object is returned.
 
-#### Listing 3.2.1 - [ConstructorDemo.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect2/ConstructorDemo.java)
+#### Listing 3.2.1 - [ConstructorDemo.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect2/ConstructorDemo.java)
 ``` java title="ConstructorDemo.java"
 --8<-- "code/src/chap03/sect2/ConstructorDemo.java"
 ```
@@ -55,7 +55,7 @@ The compiler also converts an object to a string when needed for string concaten
 
 ```java
 BigInteger avConstant = new BigInteger("602214076000000000000000");
-System.out.println("Avogadro's constant: " + avConstant);
+IO.println("Avogadro's constant: " + avConstant);
 ```
 
 The left operand of `+` is a string, so the right operand must also be a string. The compiler 
@@ -67,7 +67,7 @@ The `toString` method can also be called directly, as shown in the following cod
 // display last 10 digits
 String digits = bigInteger.toString();
 int n = digits.length();
-System.out.println(digits.substring(n - 10));
+IO.println(digits.substring(n - 10));
 ```
 
 ## 3.2.3 Import Statements
@@ -95,7 +95,7 @@ objects are created with the `new` operator and initialized by a constructor.
 In Listing 3.2.4, characters in a `StringBuilder` are replaced and reversed. The program's output 
 confirms that the objects themselves are modified by the mutators.
 
-#### Listing 3.2.4 - [StringBuilderDemo.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect2/StringBuilderDemo.java)
+#### Listing 3.2.4 - [StringBuilderDemo.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect2/StringBuilderDemo.java)
 ``` java title="StringBuilderDemo.java"
 --8<-- "code/src/chap03/sect2/StringBuilderDemo.java"
 ```
@@ -120,13 +120,13 @@ is illustrated by the following two code fragments, which produce the same outpu
 ```java
 StringBuilder country = new StringBuilder("FINLAND");
 country.replace(0, 3, "ICE");
-System.out.println(country); // ICELAND
+IO.println(country); // ICELAND
 ```
 
 ```java
 String country = "FINLAND";
 country = "ICE" + country.substring(3);
-System.out.println(country); // ICELAND
+IO.println(country); // ICELAND
 ```
 
 Strings are convenient for construction, concatenation, and general text processing. When a sequence 
@@ -157,13 +157,15 @@ have different numbers or types of arguments.
 application, factory methods can return a reference to the same instance instead of creating a new 
 one.
 
-In Listing 3.2.5, `System.out.printf` (*f* is for *format*) outputs currency symbols and dates. It 
-formats strings containing various types of data in the same way as `String.format` (Section 3.1.3). 
-The `%n` at the end of the format string is an escape sequence for a line separator. While `\n` 
-usually works, the correct encoding of a line separator is platform-dependent. However, `printf` and 
-`String.format` replace `%n` with the correct platform line separator (probably `\n` or `\r\n`).
+In Listing 3.2.5, the `formatted` method inserts currency symbols and dates into strings, and 
+`println` outputs them. It formats strings containing various types of data in the same way as 
+`String.format` (Section 3.1.3), but it is called on the format string itself. In a format string, 
+`%n` is an escape sequence for a line separator, which `println` supplies at the end of each line. 
+While `\n` usually works, the correct encoding of a line separator is platform-dependent. However, 
+`formatted` and `String.format` replace `%n` with the correct platform line separator (probably `\n` 
+or `\r\n`).
 
-#### Listing 3.2.5 - [FactoryMethodDemo.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect2/FactoryMethodDemo.java)
+#### Listing 3.2.5 - [FactoryMethodDemo.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect2/FactoryMethodDemo.java)
 ``` java title="FactoryMethodDemo.java"
 --8<-- "code/src/chap03/sect2/FactoryMethodDemo.java"
 ```
@@ -184,7 +186,7 @@ Consider the following alternative code for outputting a date:
 
 ```java
 LocalDate apollo11 = LocalDate.of(1969, 7, 20);
-System.out.printf("First moon landing: " + apollo11);
+IO.println("First moon landing: " + apollo11);
 ```
 
 ??? "Output"

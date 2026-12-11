@@ -1,21 +1,16 @@
-package chap03.sect1;
-
 /**
  * Demonstrates escape sequences and Unicode characters.
  *
  * @author Drue Coles
  */
-public class EscapeDemo {
+void main() {
+   IO.println("A\tB\tC");
+   IO.println("1\n2\n3");
 
-   public static void main(String[] args) {
-      System.out.println("A\tB\tC");
-      System.out.println("1\n2\n3");
+   IO.println("She said, \"Attack!\"");
+   IO.println("Slash: /");
+   IO.println("Backslash: \\");
 
-      System.out.println("She said, \"Attack!\"");
-      System.out.println("Slash: /");
-      System.out.println("Backslash: \\");
-
-      String symbols = "\u03c0 \u21c6 \u266c \u222c \u2665 \u2605";
-      System.out.println("Unicode: " + symbols);
-   }
+   String symbols = "\u03c0 \u21c6 \u266c \u222c \u2665 \u2605";
+   IO.println("Unicode: " + symbols);
 }

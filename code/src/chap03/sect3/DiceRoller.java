@@ -1,5 +1,3 @@
-package chap03.sect3;
-
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
@@ -7,18 +5,15 @@ import java.util.concurrent.ThreadLocalRandom;
  *
  * @author Drue Coles
  */
-public class DiceRoller {
+void main() {
+   ThreadLocalRandom rand = ThreadLocalRandom.current();
 
-   public static void main(String[] args) {
-      ThreadLocalRandom rand = ThreadLocalRandom.current();
+   // roll dice and compute sum
+   int die1 = rand.nextInt(1, 7);
+   int die2 = rand.nextInt(1, 7);
+   int sum = die1 + die2;
 
-      // roll dice and compute sum
-      int die1 = rand.nextInt(1, 7);
-      int die2 = rand.nextInt(1, 7);
-      int sum = die1 + die2;
-
-      System.out.println("First die: " + die1);
-      System.out.println("Second die: " + die2);
-      System.out.println("Sum: " + sum);
-   }
+   IO.println("First die: " + die1);
+   IO.println("Second die: " + die2);
+   IO.println("Sum: " + sum);
 }

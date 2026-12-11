@@ -1,22 +1,17 @@
-package chap03.sect1;
-
 /**
  * Demonstrates string immutability.
  *
  * @author Drue Coles
  */
-public class ImmutabilityDemo {
+void main() {
+   String animal = "quokka";
+   IO.println(animal);
 
-   public static void main(String[] args) {
-      String animal = "quokka";
-      System.out.println(animal);
+   // toUpperCase does not mutate the string
+   IO.println(animal.toUpperCase());
+   IO.println(animal);
 
-      // toUpperCase does not mutate the string
-      System.out.println(animal.toUpperCase());
-      System.out.println(animal);
-
-      // changing the reference, not the referent
-      animal = animal.toUpperCase();
-      System.out.println(animal);
-   }
+   // changing the reference, not the referent
+   animal = animal.toUpperCase();
+   IO.println(animal);
 }

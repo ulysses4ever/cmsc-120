@@ -33,7 +33,7 @@ exception.
 
 Listing 3.4.1 performs an exponentiation with a base and exponent entered by the user.
 
-#### Listing 3.4.1 - [PowerCalculator.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect4/PowerCalculator.java)
+#### Listing 3.4.1 - [PowerCalculator.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect4/PowerCalculator.java)
 ``` java title="PowerCalculator.java"
 --8<-- "code/src/chap03/sect4/PowerCalculator.java"
 ```
@@ -55,9 +55,9 @@ the stream until `nextInt` is called again.
 It would also be possible to prompt for the base and exponent separately:
 
 ```java
-System.out.print("Enter an integer (base): ");
+IO.print("Enter an integer (base): ");
 int base = in.nextInt();
-System.out.print("Enter an integer (exponent): ");
+IO.print("Enter an integer (exponent): ");
 int exponent = in.nextInt();
 ```
 
@@ -75,8 +75,8 @@ bitwise operators (not covered in this book). Java does not have an exponentiati
 operations, including exponentiation.
 
 Note that the program outputs the result with commas to separate thousands. This is achieved using 
-the format specifier `%,d` in the call to `printf`. Recall that `%d` is a placeholder for an 
-integral value. The comma in `%,d` instructs `printf` to include locale-appropriate separators.
+the format specifier `%,d` in the call to `formatted`. Recall that `%d` is a placeholder for an 
+integral value. The comma in `%,d` instructs `formatted` to include locale-appropriate separators.
 A **locale** identifies a language and region, which determine conventions for formatting numbers, 
 dates, currencies, and other values.
 
@@ -167,9 +167,9 @@ to `long` or `double` before adding 1 avoids overflow for this particular calcul
 
 ```java
 int x = 2_147_483_647; // 2^31 - 1
-System.out.println(x + 1); // overflow
-System.out.println((long) x + 1);
-System.out.println((double) x + 1);
+IO.println(x + 1); // overflow
+IO.println((long) x + 1);
+IO.println((double) x + 1);
 ```
 
 ??? "Output"

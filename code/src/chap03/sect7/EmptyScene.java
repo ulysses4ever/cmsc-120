@@ -1,5 +1,3 @@
-package chap03.sect7;
-
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.scene.layout.Pane;
@@ -26,7 +24,7 @@ public class EmptyScene extends Application {
       stage.show();
    }
 
-   public static void main(String[] args) {
-      launch(args);
+   void main() {
+      launch();
    }
 }

@@ -38,9 +38,9 @@ Listing 3.5.1, this method is used to obtain the base, while the exponent is rea
 `nextInt`. The exponentiation is then performed with `BigInteger`’s `pow` method, avoiding the 
 overflow that occurred with primitive values using `Math.pow`.
 
-The `printf` method can format a `BigInteger` with `%,d` as if it were an `int`.
+The `formatted` method can format a `BigInteger` with `%,d` as if it were an `int`.
 
-#### Listing 3.5.1 - [PowerCalculator.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect5/PowerCalculator.java)
+#### Listing 3.5.1 - [PowerCalculator.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect5/PowerCalculator.java)
 ``` java title="PowerCalculator.java"
 --8<-- "code/src/chap03/sect5/PowerCalculator.java"
 ```
@@ -74,7 +74,7 @@ objects for common values to avoid repeated allocation and initialization. For e
 ```java
 // 2^127 - 1 is a Mersenne prime
 BigInteger prime = BigInteger.TWO.pow(127).subtract(BigInteger.ONE);
-System.out.printf("2^127 – 1 = %,d %n", prime);
+IO.println("2^127 – 1 = %,d ".formatted(prime));
 ```
 
 ??? "Output"

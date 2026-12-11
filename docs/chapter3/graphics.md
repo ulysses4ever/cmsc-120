@@ -54,7 +54,7 @@ certain IDEs, performing pre-launch setup, or targeting older Java versions — 
 Listing 3.7.3 does nothing more than display an empty scene, but it illustrates the high-level 
 structure of every JavaFX application.
 
-#### Listing 3.7.3 - [EmptyScene.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect7/EmptyScene.java)
+#### Listing 3.7.3 - [EmptyScene.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect7/EmptyScene.java)
 ``` java title="EmptyScene.java"
 --8<-- "code/src/chap03/sect7/EmptyScene.java"
 ```
@@ -89,7 +89,7 @@ corner of the scene, with x increasing to the right and y increasing downward.
 Each rectangle is added to the scene graph by calling `getChildren()` on the root node and inserting 
 the rectangle into the returned list.
 
-#### Listing 3.7.4 - [RandomTricolorFlag.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect7/RandomTricolorFlag.java)
+#### Listing 3.7.4 - [RandomTricolorFlag.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect7/RandomTricolorFlag.java)
 ``` java title="RandomTricolorFlag.java"
 --8<-- "code/src/chap03/sect7/RandomTricolorFlag.java"
 ```
@@ -132,7 +132,7 @@ can represent any closed shape with straight-line sides. Its constructor takes a
 coordinates specifying the corners in the order they are connected; the last corner is automatically 
 joined to the first to close the polygon.
 
-#### Listing 3.7.5 - [Arrow.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect7/Arrow.java)
+#### Listing 3.7.5 - [Arrow.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect7/Arrow.java)
 ``` java title="Arrow.java"
 --8<-- "code/src/chap03/sect7/Arrow.java"
 ```

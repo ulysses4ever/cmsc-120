@@ -21,7 +21,7 @@ certain aspects of string handling are built directly into the language:
 
 This language-level support for string handling is illustrated in Listing 3.1.1.
 
-#### Listing 3.1.1 - [ConcatDemo.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect1/ConcatDemo.java)
+#### Listing 3.1.1 - [ConcatDemo.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect1/ConcatDemo.java)
 ``` java title="ConcatDemo.java"
 --8<-- "code/src/chap03/sect1/ConcatDemo.java"
 ```
@@ -51,7 +51,7 @@ arguments (possibly empty).
 
 The String class has over 60 instance methods, several of which appear in Listing 3.1.2.
 
-#### Listing 3.1.2 - [InstanceMethodDemo.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect1/InstanceMethodDemo.java)
+#### Listing 3.1.2 - [InstanceMethodDemo.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect1/InstanceMethodDemo.java)
 ``` java title="InstanceMethodDemo.java"
 --8<-- "code/src/chap03/sect1/InstanceMethodDemo.java"
 ```
@@ -97,7 +97,7 @@ The final statement in the program demonstrates **method chaining** — a techni
 several methods in sequence on the same object:
 
 ```java
-System.out.println(s1.replaceAll("pyba", "").repeat(2));
+IO.println(s1.replaceAll("pyba", "").repeat(2));
 ```
 
 First, `"pyba"` is removed from `"capybara"` by replacing it with an empty string, producing
@@ -107,7 +107,7 @@ First, `"pyba"` is removed from `"capybara"` by replacing it with an empty strin
 ```java
 String s2 = s1.replace("pyba", "");
 String s3 = s2.repeat(2);
-System.out.println(s3);
+IO.println(s3);
 ```
 
 ## 3.1.3 Static Methods
@@ -124,10 +124,9 @@ only in relation to a particular string.
 Static methods are easy to recognize in code. Because they do not access or modify any object's
 internal data, they are called through the class name rather than through an object reference.
 
-The `main` method is static because when a program starts, no objects have been created yet, so
-there is no instance on which to call an instance method. The entry point therefore must be a
-static method that the JVM can invoke directly through the class, without relying on an existing
-object.
+The `main` method of a compact source file is not static. When such a program starts, Java creates
+an object of the class it made for the file's methods and calls `main` on that object, so `main` is
+an instance method like the others in the file.
 
 Listing 3.1.3 introduces two static methods of the String class. The program first constructs a
 flight route code by concatenating strings, then shows how the same work can be done more
@@ -135,7 +134,7 @@ flexibly using the static methods `String.format` and `String.join` (discussed b
 methods separate the formatting logic from the data, making it easier to adjust either without
 rewriting the entire statement.
 
-#### Listing 3.1.3 - [StaticMethodDemo.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect1/StaticMethodDemo.java)
+#### Listing 3.1.3 - [StaticMethodDemo.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect1/StaticMethodDemo.java)
 ``` java title="StaticMethodDemo.java"
 --8<-- "code/src/chap03/sect1/StaticMethodDemo.java"
 ```
@@ -214,7 +213,7 @@ expected to convert the string to uppercase letters, but the second output state
 this is not the case. Instead, the method creates and returns a new string whose letters have
 been converted.
 
-#### Listing 3.1.5 - [ImmutabilityDemo.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect1/ImmutabilityDemo.java)
+#### Listing 3.1.5 - [ImmutabilityDemo.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect1/ImmutabilityDemo.java)
 ``` java title="ImmutabilityDemo.java"
 --8<-- "code/src/chap03/sect1/ImmutabilityDemo.java"
 ```
@@ -247,7 +246,7 @@ but the string created and returned by `toUpperCase` is anonymous:
 
 ```java
 String animal = "quokka";
-System.out.println(animal.toUpperCase());
+IO.println(animal.toUpperCase());
 ```
 
 Anonymous objects can simplify code by eliminating unnecessary variables. However, if the object
@@ -257,7 +256,7 @@ used like this:
 ```java
 String animal = "quokka";
 String upperAnimal = animal.toUpperCase();
-System.out.println(upperAnimal);
+IO.println(upperAnimal);
 ```
 
 Even when an object is used only once, giving it a descriptive name can sometimes make the code
@@ -272,8 +271,8 @@ string, an escape sequence counts as a single character:
 
 ```java
 String str = "A\nB";
-System.out.println(str);
-System.out.println(str.length());
+IO.println(str);
+IO.println(str.length());
 ```
 
 ??? "Output"
@@ -297,7 +296,7 @@ She said, "Attack!"
 You cannot simply wrap it in double quotation marks like this:
 
 ```java
-System.out.println("She said, "Attack!""); // syntax error
+IO.println("She said, "Attack!""); // syntax error
 ```
 
 The compiler interprets `"She said, "` as a string literal followed by stray text. To include a
@@ -306,7 +305,7 @@ double quotation mark in a string, escape it with `\"`.
 Backslashes present the same problem:
 
 ```java
-System.out.println("Here is a backslash: \"); // syntax error
+IO.println("Here is a backslash: \"); // syntax error
 ```
 
 Here the backslash is interpreted as the start of an escape sequence. To include a literal
@@ -315,7 +314,7 @@ backslash, escape it as `\\`.
 These escape sequences are demonstrated in Listing 3.1.7. The final line of output uses Unicode
 escapes (`\uXXXX`), which are discussed below.
 
-#### Listing 3.1.7 - [EscapeDemo.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap03/sect1/EscapeDemo.java)
+#### Listing 3.1.7 - [EscapeDemo.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap03/sect1/EscapeDemo.java)
 ``` java title="EscapeDemo.java"
 --8<-- "code/src/chap03/sect1/EscapeDemo.java"
 ```
