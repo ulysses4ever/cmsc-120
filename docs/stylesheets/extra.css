@@ -11,3 +11,21 @@
   overflow-y: auto;
   border-radius: 6px;
 }
+
+/* The footer in the page's own colors, not Material's black band: on a small
+   screen the band took a third of the view. A thin rule sets it apart. */
+:root, [data-md-color-scheme="default"] {
+  --md-footer-bg-color: transparent;
+  --md-footer-bg-color--dark: transparent;
+  --md-footer-fg-color: var(--md-default-fg-color--light);
+  --md-footer-fg-color--light: var(--md-default-fg-color--light);
+  --md-footer-fg-color--lighter: var(--md-default-fg-color--lighter);
+}
+
+.md-footer {
+  border-top: 0.05rem solid var(--md-default-fg-color--lightest);
+}
+
+.md-copyright {
+  font-size: 0.6rem;
+}

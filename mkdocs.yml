@@ -2,7 +2,7 @@ site_name: Java for CMSC 120
 site_url: https://ulysses4ever.github.io/cmsc-120/
 copyright: >-
   A derivative of Drue Coles' <a href="https://drue-coles.github.io/cmsc-120/">Java for CMSC 120</a>,
-  prepared by Artem Pelenitsyn. Both are dedicated to the public domain under CC0 1.0.
+  prepared by Artem Pelenitsyn. CC0 1.0.
 
 theme:
   name: material
@@ -73,3 +73,6 @@ nav:
      - "7.3 ArrayLists": chapter7/array-lists.md
      - "7.4 Two-Dimensional Arrays": chapter7/two-dim-arrays.md
      - "7.5 Practice Problems": chapter7/practice-problems.md
+
+extra:
+  generator: false   # no "Made with Material for MkDocs" line in the footer
