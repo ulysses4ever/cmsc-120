@@ -30,7 +30,7 @@ The `+=` operator can also be used to combine string concatenation and assignmen
 ```java
 String animal = "ant"; 
 animal += "elope";
-System.out.println(animal); // antelope
+IO.println(animal); // antelope
 ```
 
 Incrementing or decrementing an `int` variable by one is common, especially in loops. Compound 
@@ -42,7 +42,7 @@ int x = 3;
 int y = 8; 
 x++; // same as x += 1; 
 y--; // same as y -= 1; 
-System.out.println(x + " " + y); // 4 7
+IO.println(x + " " + y); // 4 7
 ```
 
 The increment and decrement operators can be written in two forms. The *postfix form* is shown
@@ -54,9 +54,9 @@ example, the following:
 ```java
 int x = 3; 
 int y = x++;
-System.out.println(x + " " + y); // 4 3
+IO.println(x + " " + y); // 4 3
 int z = 8;
-System.out.println(--z); // 7
+IO.println(--z); // 7
 ```
 
 In the second line, two things are happening: `x` is being incremented and `y` is being assigned the
@@ -93,7 +93,7 @@ of *E* for another possible execution of the body.
 Listing 6.1.2a uses a `while` loop to calculate the sum of positive integers up to a user-specified 
 limit. 
 
-#### Listing 6.1.2a - [Summer.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap06/sect1/Summer.java)
+#### Listing 6.1.2a - [Summer.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap06/sect1/Summer.java)
 ``` java title="Summer.java"
 --8<-- "code/src/chap06/sect1/Summer.java"
 ```
@@ -107,7 +107,7 @@ limit.
 Listing 6.1.2b uses a `while` loop to simulate the Gambler's Ruin, a statistical concept concerning 
 a simple coin-flipping game. The details are explained in the class documentation.
 
-#### Listing 6.1.2b - [GamblersRuin.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap06/sect1/GamblersRuin.java)
+#### Listing 6.1.2b - [GamblersRuin.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap06/sect1/GamblersRuin.java)
 ``` java title="GamblersRuin.java"
 --8<-- "code/src/chap06/sect1/GamblersRuin.java"
 ```

@@ -11,7 +11,7 @@ executing the body, and updated after each iteration.
 ```java
 int i = 0; 
 while (i < 20) {
-   System.out.print("*"); 
+   IO.print("*"); 
    i++;
 }
 ```
@@ -26,7 +26,7 @@ previous example can be rewritten as:
 
 ```java
 for (int i = 0; i < 20; i++) { 
-    System.out.print("*");
+    IO.print("*");
 } 
 ```
 
@@ -46,7 +46,7 @@ evaluation of *E*.
 Listing 6.2.1a revises the `Summer` program from the previous section using a `for` loop instead of 
 a `while` loop.
 
-#### Listing 6.2.1a - [Summer.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap06/sect2/Summer.java)
+#### Listing 6.2.1a - [Summer.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap06/sect2/Summer.java)
 ``` java title="Summer.java"
 --8<-- "code/src/chap06/sect2/Summer.java"
 ```
@@ -54,7 +54,7 @@ a `while` loop.
 Listing 6.2.1b presents a more substantial application. It approximates π using partial sums of an 
 infinite series familiar to students of calculus. 
 
-#### Listing 6.2.1b - [PiApproximator.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap06/sect2/PiApproximator.java)
+#### Listing 6.2.1b - [PiApproximator.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap06/sect2/PiApproximator.java)
 ``` java title="PiApproximator.java"
 --8<-- "code/src/chap06/sect2/PiApproximator.java"
 ```
@@ -74,7 +74,7 @@ less than 50%, but it is close (as will be seen in Section 6.3).
 Chapter 5 presented a program that simulates the first roll of the game. Listing 6.2.2 simulates 
 the game in its entirety. The rules are described in the class documentation.
 
-#### Listing 6.2.2 - [Craps.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap06/sect2/Craps.java)
+#### Listing 6.2.2 - [Craps.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap06/sect2/Craps.java)
 ``` java title="Craps.java"
 --8<-- "code/src/chap06/sect2/Craps.java"
 ```
@@ -139,7 +139,7 @@ Listing 6.2.3 is a JavaFX application that performs these steps to draw the frac
 application is a bit longer and more involved than earlier ones, but the documentation clarifies the 
 logic. 
 
-#### Listing 6.2.3 - [Fractal.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap06/sect2/Fractal.java)
+#### Listing 6.2.3 - [Fractal.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap06/sect2/Fractal.java)
 ``` java title="Fractal.java"
 --8<-- "code/src/chap06/sect2/Fractal.java"
 ```

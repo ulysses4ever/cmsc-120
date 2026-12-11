@@ -1,5 +1,3 @@
-package chap06.sect2;
-
 import java.util.Scanner;
 
 /**
@@ -7,19 +5,16 @@ import java.util.Scanner;
  *
  * @author Drue Coles
  */
-public class Summer {
+void main() {
 
-   public static void main(String[] args) {
+   IO.print("Enter a positive integer: ");
+   Scanner in = new Scanner(System.in);
+   final int limit = in.nextInt();
 
-      System.out.print("Enter a positive integer: ");
-      Scanner in = new Scanner(System.in);
-      final int limit = in.nextInt();
-
-      int sum = 0;
-      for (int next = 1; next <= limit; next++) {
-         sum += next;
-      }
-
-      System.out.printf("1 + 2 + 3 + ... + %,d = %,d %n", limit, sum);
+   int sum = 0;
+   for (int next = 1; next <= limit; next++) {
+      sum += next;
    }
+
+   IO.println("1 + 2 + 3 + ... + %,d = %,d ".formatted(limit, sum));
 }

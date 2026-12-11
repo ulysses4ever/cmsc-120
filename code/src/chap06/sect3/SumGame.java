@@ -1,5 +1,3 @@
-package chap06.sect3;
-
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
@@ -8,33 +6,30 @@ import java.util.concurrent.ThreadLocalRandom;
  *
  * @author Drue Coles
  */
-public class SumGame {
+void main() {
+   final int numGames = 100_000_000;
+   int wins = 0;
 
-   public static void main(String[] args) {
-      final int numGames = 100_000_000;
-      int wins = 0;
-
-      System.out.printf("Simulating %,d trials of the Sum Game... %n", numGames);
-      for (int i = 0; i < numGames; i++) {
-         if (playerWins()) {
-            wins++;
-         }
+   IO.println("Simulating %,d trials of the Sum Game... ".formatted(numGames));
+   for (int i = 0; i < numGames; i++) {
+      if (playerWins()) {
+         wins++;
       }
-
-      double probability = (double) wins / numGames * 100;
-      System.out.printf("Estimated probability of winning: %.3f%% %n", probability);
    }
 
-   /**
-    * Simulates the Sum Game.
-    *
-    * @return true if the player wins and false otherwise
-    */
-   private static boolean playerWins() {
-      ThreadLocalRandom rand = ThreadLocalRandom.current();
-      int a = rand.nextInt(1, 7);
-      int b = rand.nextInt(1, 7);
-      int c = rand.nextInt(1, 7);
-      return a == b + c || b == a + c || c == a + b;
-   }
+   double probability = (double) wins / numGames * 100;
+   IO.println("Estimated probability of winning: %.3f%% ".formatted(probability));
+}
+
+/**
+ * Simulates the Sum Game.
+ *
+ * @return true if the player wins and false otherwise
+ */
+boolean playerWins() {
+   ThreadLocalRandom rand = ThreadLocalRandom.current();
+   int a = rand.nextInt(1, 7);
+   int b = rand.nextInt(1, 7);
+   int c = rand.nextInt(1, 7);
+   return a == b + c || b == a + c || c == a + b;
 }

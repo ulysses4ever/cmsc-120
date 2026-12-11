@@ -647,7 +647,7 @@ The following helper method can be used to display the results in an alert dialo
 /**
  * Creates and returns an alert dialog with the simulation results.
  */
-private static Alert getAlert(int pointsInQuarterCircle, int totalPoints) {
+Alert getAlert(int pointsInQuarterCircle, int totalPoints) {
     // Consult the API documentation for the Alert class.
 }
 ```
@@ -680,7 +680,7 @@ trigonometry, but the following code can be used without understanding the mathe
  * @param rStep increase in radius between successive vertices
  * @param aStep increase in angle (in degrees) between successive vertices 
  */
-private static Polyline getSpiral(int x, int y, int n, double rStep, double aStep) {
+Polyline getSpiral(int x, int y, int n, double rStep, double aStep) {
     Polyline spiral = new Polyline();
     double radius = 0;
     for (double angle = 0; angle < 2 * n * Math.PI; angle += Math.toRadians(aStep)) {

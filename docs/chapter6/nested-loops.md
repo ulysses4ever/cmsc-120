@@ -14,9 +14,9 @@ the table. This process is depicted by the flowchart in Figure 6.4.1.
 ```java
 for (int i = 1; i <= 5; i++) { 
     for (int j = 1; j <= 7; j++) { 
-        System.out.printf("%3d", i * j);
+        IO.print("%3d".formatted(i * j));
     }
-    System.out.println(); 
+    IO.println(); 
 }
 ```
 
@@ -38,7 +38,7 @@ in Section 6.3.1. However, the probability can be calculated directly and exactl
 all three-die combinations and counting those that satisfy the winning criterion. Listing 6.4.2 
 performs this task using three nested loops, each iterating over the possible values of one die.
 
-#### Listing 6.4.2 - [SumGame.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap06/sect4/SumGame.java)
+#### Listing 6.4.2 - [SumGame.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap06/sect4/SumGame.java)
 ``` java title="SumGame.java"
 --8<-- "code/src/chap06/sect4/SumGame.java"
 ```
@@ -56,10 +56,10 @@ combination as it occurs:
 
 ```java
 for (int d3 = 1; d3 <= sides; d3++) {
-    System.out.printf("%n %d-%d-%d", d1, d2, d3); // output current combination
+    IO.print("%n %d-%d-%d".formatted(d1, d2, d3)); // output current combination
     if (d1 == d2 + d3 || d2 == d1 + d3 || d3 == d1 + d2) {
         winningRolls++;
-        System.out.println(" ★"); // mark winning combination
+        IO.println(" ★"); // mark winning combination
     }
 }
 ```
@@ -85,7 +85,7 @@ alternating red and black checkers. The outer loop repeats once for each row of 
 row, the inner loop repeats once for each column. Each (row, column) combination is checked to 
 determine the correct color of the corresponding checker.
 
-#### Listing 6.4.3 - [Checkers.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap06/sect4/Checkers.java)
+#### Listing 6.4.3 - [Checkers.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap06/sect4/Checkers.java)
 ``` java title="Checkers.java"
 --8<-- "code/src/chap06/sect4/Checkers.java"
 ```

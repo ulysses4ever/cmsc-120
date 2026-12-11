@@ -1,5 +1,3 @@
-package chap06.sect1;
-
 import java.util.Scanner;
 import java.util.concurrent.ThreadLocalRandom;
 
@@ -10,31 +8,28 @@ import java.util.concurrent.ThreadLocalRandom;
  *
  * @author Drue Coles
  */
-public class GamblersRuin {
+void main() {
+    IO.print("Enter initial balance: $");
+    Scanner in = new Scanner(System.in);
+    int balance = in.nextInt();
+    int max = balance;
+    int coinFlips = 0;
 
-    public static void main(String[] args) {
-        System.out.print("Enter initial balance: $");
-        Scanner in = new Scanner(System.in);
-        int balance = in.nextInt();
-        int max = balance;
-        int coinFlips = 0;
-
-        // simulate coin flips until balance reaches 0
-        ThreadLocalRandom rand = ThreadLocalRandom.current();
-        while (balance > 0) {
-            if (rand.nextBoolean()) {
-                balance++;
-            } else {
-                balance--;
-            }
-            coinFlips++;
-            
-            if (balance > max) {
-                max = balance;
-            }
+    // simulate coin flips until balance reaches 0
+    ThreadLocalRandom rand = ThreadLocalRandom.current();
+    while (balance > 0) {
+        if (rand.nextBoolean()) {
+            balance++;
+        } else {
+            balance--;
         }
+        coinFlips++;
 
-        System.out.printf("Number of flips: %,d %n", coinFlips);
-        System.out.printf("Maximum balance: $%,d %n", max);
+        if (balance > max) {
+            max = balance;
+        }
     }
+
+    IO.println("Number of flips: %,d ".formatted(coinFlips));
+    IO.println("Maximum balance: $%,d ".formatted(max));
 }

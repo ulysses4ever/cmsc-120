@@ -1,5 +1,3 @@
-package chap06.sect2;
-
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
@@ -13,42 +11,39 @@ import java.util.concurrent.ThreadLocalRandom;
  *
  * @author Drue Coles
  */
-public class Craps {
+void main() {
+   // come-out roll
+   ThreadLocalRandom rand = ThreadLocalRandom.current();
+   int die1 = rand.nextInt(1, 7);
+   int die2 = rand.nextInt(1, 7);
+   final int comeOutRoll = die1 + die2;
+   IO.println("%d + %d = %d ".formatted(die1, die2, comeOutRoll));
 
-   public static void main(String[] args) {
-      // come-out roll
-      ThreadLocalRandom rand = ThreadLocalRandom.current();
-      int die1 = rand.nextInt(1, 7);
-      int die2 = rand.nextInt(1, 7);
-      final int comeOutRoll = die1 + die2;
-      System.out.printf("%d + %d = %d %n", die1, die2, comeOutRoll);
+   // check if player wins or loses on come-out roll
+   if (comeOutRoll == 7 || comeOutRoll == 11) {
+      IO.println("Natural. You win.");
+      return;
+   }
+   if (comeOutRoll == 2 || comeOutRoll == 3 || comeOutRoll == 12) {
+      IO.println("Craps. You lose.");
+      return;
+   }
 
-      // check if player wins or loses on come-out roll
-      if (comeOutRoll == 7 || comeOutRoll == 11) {
-         System.out.println("Natural. You win.");
-         return;
-      }
-      if (comeOutRoll == 2 || comeOutRoll == 3 || comeOutRoll == 12) {
-         System.out.println("Craps. You lose.");
-         return;
-      }
+   IO.println("The point is %d. ".formatted(comeOutRoll));
 
-      System.out.printf("The point is %d. %n", comeOutRoll);
+   int roll = 0; // ensures loop executes at least once
 
-      int roll = 0; // ensures loop executes at least once
+   // keep rolling until player matches point or rolls seven
+   while (roll != comeOutRoll && roll != 7) {
+      die1 = rand.nextInt(1, 7);
+      die2 = rand.nextInt(1, 7);
+      roll = die1 + die2;
+      IO.println("%d + %d = %d ".formatted(die1, die2, roll));
+   }
 
-      // keep rolling until player matches point or rolls seven
-      while (roll != comeOutRoll && roll != 7) {
-         die1 = rand.nextInt(1, 7);
-         die2 = rand.nextInt(1, 7);
-         roll = die1 + die2;
-         System.out.printf("%d + %d = %d %n", die1, die2, roll);
-      }
-
-      if (roll == comeOutRoll) {
-         System.out.println("You rolled the point. You win.");
-      } else {
-         System.out.println("Seven out. You lose.");
-      }
+   if (roll == comeOutRoll) {
+      IO.println("You rolled the point. You win.");
+   } else {
+      IO.println("Seven out. You lose.");
    }
 }

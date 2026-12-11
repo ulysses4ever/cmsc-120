@@ -1,5 +1,3 @@
-package chap06.sect4;
-
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.scene.layout.Pane;
@@ -43,7 +41,7 @@ public class Checkers extends Application {
         stage.show();
     }
 
-    public static void main(String[] args) {
-        launch(args);
+    void main() {
+        launch();
     }
 }

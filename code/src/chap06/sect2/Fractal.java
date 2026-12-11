@@ -1,5 +1,3 @@
-package chap06.sect2;
-
 import javafx.application.Application;
 import javafx.geometry.Point2D;
 import javafx.scene.Scene;
@@ -53,7 +51,7 @@ public class Fractal extends Application {
     /**
      * Returns one of three given points selected at random.
      */
-    private static Point2D randomCorner(Point2D a, Point2D b, Point2D c) {
+    Point2D randomCorner(Point2D a, Point2D b, Point2D c) {
         return switch (ThreadLocalRandom.current().nextInt(3)) {
             case 0 -> a;
             case 1 -> b;
@@ -64,14 +62,14 @@ public class Fractal extends Application {
     /**
      * Returns the midpoint of the line segment connecting p and q.
      */
-    private static Point2D midpoint(Point2D p, Point2D q) {
+    Point2D midpoint(Point2D p, Point2D q) {
         return new Point2D(
                 (p.getX() + q.getX()) / 2,
                 (p.getY() + q.getY()) / 2
         );
     }
 
-    public static void main(String[] args) {
-        launch(args);
+    void main() {
+        launch();
     }
 }
