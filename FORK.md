@@ -74,13 +74,12 @@ Listing numbers, file names and section numbers do not change.
   one that reads the clock the same but for its digits; one with randomness
   must run and print something (`CHECK_RUNS=--show` prints
   both outputs to compare by eye); a JavaFX program must compile.
-- **`make site`**, `tools/check_site.sh`: `mkdocs build` gives exactly
-  upstream's warnings, `tools/site-warnings-base.txt`, and no new one.
-  Upstream's build has 14, images its pages link and the repository lacks,
-  so `--strict` cannot pass here.
+- **`make site`**, `tools/check_site.sh`: `mkdocs build` gives no warning.
+  Upstream's repository lacks fourteen images its chapter 7 links, and its
+  build warns about each; the fork has them, from upstream's published site.
 
-On upstream's own files, before the change, `runs` and `site` pass and
-`forms` and `docs` report what there is to do: 515 and 115 problems.
+On upstream's own files, before the change, `runs` passed and `forms` and
+`docs` reported what there was to do: 515 and 115 problems.
 
 ### How the work goes
 
