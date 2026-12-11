@@ -8,7 +8,7 @@ Java program, regardless of its size or purpose.
 
 A program is a sequence of instructions, but instructions in Java are not freestanding — they 
 must occur within a method. The entry point to a Java application is a special method named `main`, 
-which always looks exactly like this:
+which in its simplest form looks like this:
 
 ```java
 void main() {
@@ -19,12 +19,12 @@ void main() {
 The first line is the **method header**, and the **method body** (here empty) follows, enclosed in 
 curly braces.
 
-The word `void` is a **keyword** — a reserved words with specific meanings 
+The word `void` is a **keyword** — a reserved word with a specific meaning 
 in the language. The original release of Java defined 47 keywords, and recent versions define 51, 
 with an additional 17 contextually reserved — that is, reserved only in specific contexts.
 
 The meaning of the parentheses in the header will become clear later; for 
-now, it suffices to know that the `main` method is always written the way you see it here. Java is 
+now, it suffices to know that the `main` method is written the way you see it here. Java is 
 case sensitive, so pay close attention to capitalization — `main` and `void` are written entirely 
 in lowercase, for example.
 

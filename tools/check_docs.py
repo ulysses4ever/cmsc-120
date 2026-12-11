@@ -5,9 +5,10 @@
   links that same file in the fork, not upstream.
 - No Java block on a page, a fragment included, uses a long form: `System.out`,
   `public static void main`, `String[] args`, or a `class` around a program.
-- No prose says them either, except on a line listed in tools/prose-allow.txt
-  (`docs/path.md: the line's text`), which is for a sentence that means to
-  name the older form, such as a note on what other books write.
+- No prose says them either. Either rule gives way for a line listed in
+  tools/prose-allow.txt (`docs/path.md: the line's text`), which is for a
+  line that means to name the older form: a note on what other books write,
+  or 7.1.5's `String[] args`, the section being about that parameter.
 
     tools/check_docs.py
 
@@ -58,7 +59,7 @@ def main():
             checks = LONG + ([CLASS] if fence and lang in ('java', '') else [])
             for pat, what in checks:
                 if re.search(pat, line):
-                    if not fence and (rel, line.strip()) in ok:
+                    if (rel, line.strip()) in ok:
                         continue
                     where = 'a Java block' if fence else 'the prose'
                     out.append(f'{rel}:{n}: {what}, in {where}: {line.strip()[:70]}')

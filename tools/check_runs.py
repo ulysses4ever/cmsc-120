@@ -3,8 +3,9 @@
 
 Both are compiled and run with the same keyboard input (tools/inputs.txt, or
 a default of numbers), with a time limit. A program that uses no randomness
-must print exactly what the original printed; one that does must run to the
-end and print something, and the two outputs are shown for an eye to compare.
+must print exactly what the original printed, and one that reads the clock
+the same but for its digits; one that does must run to the end and print
+something, and the two outputs are shown for an eye to compare.
 A JavaFX program opens a window, so it is compiled and not run.
 
     nix-shell -p jdk25 --run 'tools/check_runs.py'           every program
@@ -87,12 +88,20 @@ def main():
             ov, oo = run(old, f.stem, tmp / f'o{k}', stdin, cp)
             nv, no = run(new, f.stem, tmp / f'n{k}', stdin, cp)
             random = bool(re.search(r'\bRandom\b|ThreadLocalRandom|Math\.random', new))
+            # FavoriteTime prints the time now: the two runs a second apart differ in
+            # their digits alone, so a program that reads the clock is compared with
+            # every digit masked (2026-12-11, its one FAIL in three full runs).
+            clock = bool(re.search(r'\b(LocalTime|LocalDate|LocalDateTime|Instant|ZonedDateTime)\.now\b'
+                                   r'|currentTimeMillis|nanoTime', new))
             if nv in ('NO COMPILE', 'TIMEOUT') or nv.startswith('EXIT'):
                 verdict = 'FAIL'
             elif nv == 'compiles':
                 verdict = 'ok (JavaFX: compiles)'
             elif random:
                 verdict = 'ok (random: ran)' if no.strip() else 'FAIL'
+            elif clock:
+                mask = lambda t: re.sub(r'\d', '#', t)
+                verdict = 'ok (clock: same but digits)' if (ov, mask(oo)) == (nv, mask(no)) else 'FAIL'
             else:
                 verdict = 'ok (same output)' if (ov, oo) == (nv, no) else 'FAIL'
             if ov != 'ran' and ov != 'compiles':

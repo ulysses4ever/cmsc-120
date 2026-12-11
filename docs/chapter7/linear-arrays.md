@@ -247,16 +247,15 @@ few methods in the standard library are historical exceptions.
 
 ## 7.1.5 Command-Line Arguments
 
-The main method, the entry point to an application, may have a parameter, an array of strings 
-(often named `args`; here it is called `arguments`):
+The main method, the entry point to an application, may have a parameter (`args`):
 
 ```java
-void main(String[] arguments) {
+void main(String[] args) {
     
 }
 ```
 
-It is now clear that `arguments` is an array of strings. But where does this array come from, and how it 
+It is now clear that `args` is an array of strings. But where does this array come from, and how it 
 is used? You are probably running programs in an IDE, but it is possible to compile and run programs 
 in a terminal window provided by the operating system. The user could perform these tasks by typing 
 the following commands.
@@ -282,9 +281,9 @@ The Java runtime system creates an array of strings containing `R5-D4` and `IG-8
 an argument to `main`. The strings can be accessed as shown below.
 
 ```java
-void main(String[] arguments) { 
-    for (int i = 0; i < arguments.length; i++) { 
-        IO.println(arguments[i]);
+void main(String[] args) { 
+    for (int i = 0; i < args.length; i++) { 
+        IO.println(args[i]);
      }
 }
 ```

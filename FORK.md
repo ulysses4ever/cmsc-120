@@ -64,12 +64,15 @@ Listing numbers, file names and section numbers do not change.
   the forms above, its `@author` line kept.
 - **`make docs`**, `tools/check_docs.py`: every included file exists, every
   listing links the fork, no Java block and no prose line uses an old form
-  except those in `tools/prose-allow.txt`.
+  except the lines in `tools/prose-allow.txt`, such as 7.1.5's
+  `void main(String[] args)`: the section is about that parameter, which a
+  compact file's `main` may still take.
 - **`make runs`**, `tools/check_runs.py` under JDK 25: each program is
   compiled and run beside its original, the upstream commit in `tools/BASE`,
   with the same keyboard input (`tools/inputs.txt`, else a 7 on each line).
-  A program with no randomness must print exactly what the original did; one
-  with randomness must run and print something (`CHECK_RUNS=--show` prints
+  A program with no randomness must print exactly what the original did, and
+  one that reads the clock the same but for its digits; one with randomness
+  must run and print something (`CHECK_RUNS=--show` prints
   both outputs to compare by eye); a JavaFX program must compile.
 - **`make site`**, `tools/check_site.sh`: `mkdocs build` gives exactly
   upstream's warnings, `tools/site-warnings-base.txt`, and no new one.

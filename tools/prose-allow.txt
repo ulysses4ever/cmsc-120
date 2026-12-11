@@ -1,2 +1,5 @@
-# Lines of prose that mean to name an older form, one per line:
+# Lines on a page, prose or a Java block, that mean to name an older form, one per line:
 # docs/chapterN/page.md: the line, as it stands
+# 7.1.5, Command-Line Arguments, is about this parameter: a compact file's main may still take it.
+docs/chapter7/linear-arrays.md: void main(String[] args) {
+docs/chapter7/linear-arrays.md: void main(String[] args) {
