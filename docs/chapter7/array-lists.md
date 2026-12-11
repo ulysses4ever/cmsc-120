@@ -44,7 +44,7 @@ The compiler ensures that the type of an object added to an array list is compat
 argument used to instantiate it. In the preceding code, for example, only strings can be added to 
 `listOfStrings`. Listing 7.3.1 demonstrates basic array list functionality. 
 
-#### Listing 7.3.1 - [AnimalList.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap07/sect3/AnimalList.java)
+#### Listing 7.3.1 - [AnimalList.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap07/sect3/AnimalList.java)
 ``` java title="AnimalList.java"
 --8<-- "code/src/chap07/sect3/AnimalList.java"
 ```
@@ -106,7 +106,7 @@ Autoboxing occurs in the helper method, where each `int` value is automatically 
 `Integer` object before being added to the list. In the loop in `main`, each `Integer` in the list 
 is automatically unboxed to an `int` before being assigned to the loop variable `n`.
 
-#### Listing 7.3.2 - [Hailstones.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap07/sect3/Hailstones.java)
+#### Listing 7.3.2 - [Hailstones.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap07/sect3/Hailstones.java)
 ``` java title="Hailstones.java"
 --8<-- "code/src/chap07/sect3/Hailstones.java"
 ```

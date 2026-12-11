@@ -32,7 +32,7 @@ into the bins. A shared birthday occurs exactly when two balls land in the same 
 paradox states that this probability is slightly greater than 50%. Listing 7.2.2 is a Monte Carlo
 simulation that estimates this probability.
 
-#### Listing 7.2.2 - [BirthdayParadox.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap07/sect2/BirthdayParadox.java)
+#### Listing 7.2.2 - [BirthdayParadox.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap07/sect2/BirthdayParadox.java)
 ``` java title="BirthdayParadox.java"
 --8<-- "code/src/chap07/sect2/BirthdayParadox.java"
 ```
@@ -51,7 +51,7 @@ played before every song has been heard at least once? This is another balls-int
 each song in the playlist represents a bin, and each randomly selected song corresponds to 
 throwing a ball into that bin. Listing 7.2.3 estimates this expected value.
 
-#### Listing 7.2.3 - [RandomizedPlaylist.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap07/sect2/RandomizedPlaylist.java)
+#### Listing 7.2.3 - [RandomizedPlaylist.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap07/sect2/RandomizedPlaylist.java)
 ``` java title="RandomizedPlaylist.java"
 --8<-- "code/src/chap07/sect2/RandomizedPlaylist.java"
 ```
@@ -69,7 +69,7 @@ for-each loop is appropriate because the array elements need not be modified and
 read them sequentially. 
 
 ```java
-private static boolean allSongsPlayed(boolean[] alreadyPlayed) {
+boolean allSongsPlayed(boolean[] alreadyPlayed) {
     for (boolean played : alreadyPlayed) {
         if (!played) {
             return false;

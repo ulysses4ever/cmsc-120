@@ -12,7 +12,7 @@ declarations, a switch statement with 11 case labels, and 11 arithmetic calculat
 general form. Even if this redundancy were acceptable, the approach would not scale well to 
 additional dice or dice with a different number of sides.
 
-#### Listing 7.1.1a - [DiceSums.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap07/sect1/DiceSums.java)
+#### Listing 7.1.1a - [DiceSums.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap07/sect1/DiceSums.java)
 ``` java title="DiceSums.java"
 --8<-- "code/src/chap07/sect1/DiceSums.java"
 ```
@@ -41,7 +41,7 @@ the runtime system can immediately determine the address of any element given it
 is much shorter and simpler, and also displays the results in the form of a bar chart. To generate 
 results for 12- or 20-sided dice, `faces` can be initialized accordingly.
 
-#### Listing 7.1.1b - [DiceSums2.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap07/sect1/DiceSums2.java)
+#### Listing 7.1.1b - [DiceSums2.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap07/sect1/DiceSums2.java)
 ``` java title="DiceSums2.java"
 --8<-- "code/src/chap07/sect1/DiceSums2.java"
 ```
@@ -80,7 +80,7 @@ order to fill a sentence template with randomly chosen words. Arrays are objects
 each has a `length` attribute that stores its number of elements. The `get` method uses `length` to 
 generate a random index in the valid range for the array.
 
-#### Listing 7.1.2 - [LoveLetterGenerator.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap07/sect1/LoveLetterGenerator.java)
+#### Listing 7.1.2 - [LoveLetterGenerator.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap07/sect1/LoveLetterGenerator.java)
 ``` java title="LoveLetterGenerator.java"
 --8<-- "code/src/chap07/sect1/LoveLetterGenerator.java"
 ```
@@ -180,7 +180,7 @@ display:
 
 ```java
 int[] a = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9};
-System.out.println(Arrays.toString(a));
+IO.println(Arrays.toString(a));
 ```
 
 ??? "Output"
@@ -193,7 +193,7 @@ the array itself is copied; the individual objects are not cloned.)
 
 ```java
 int[] a2 = a.clone();
-System.out.println(Arrays.toString(a2));
+IO.println(Arrays.toString(a2));
 ```
 
 ??? "Output"
@@ -206,7 +206,7 @@ existing array.
 
 ```java
 int[] a3 = Arrays.copyOf(a, 5);
-System.out.println(Arrays.toString(a3));  
+IO.println(Arrays.toString(a3));  
 ```
 
 ??? "Output"
@@ -219,7 +219,7 @@ index is exclusive, as with the `substring` method of strings.
 
 ```java
 int[] a4 = Arrays.copyOfRange(a, 2, 7);   
-System.out.println(Arrays.toString(a4));
+IO.println(Arrays.toString(a4));
 ```
 
 ??? "Output"
@@ -234,7 +234,7 @@ starting index in the destination, and the number of elements to copy.
 ```java
 int[] a5 = new int[10];
 System.arraycopy(a, 3, a5, 3, 4);
-System.out.println(Arrays.toString(a5));  
+IO.println(Arrays.toString(a5));  
 ```
 
 ??? "Output"
@@ -247,15 +247,16 @@ few methods in the standard library are historical exceptions.
 
 ## 7.1.5 Command-Line Arguments
 
-The main method, the entry point to an application, has a parameter (`args`):
+The main method, the entry point to an application, may have a parameter, an array of strings 
+(often named `args`; here it is called `arguments`):
 
 ```java
-public static void main(String[] args) {
+void main(String[] arguments) {
     
 }
 ```
 
-It is now clear that `args` is an array of strings. But where does this array come from, and how it 
+It is now clear that `arguments` is an array of strings. But where does this array come from, and how it 
 is used? You are probably running programs in an IDE, but it is possible to compile and run programs 
 in a terminal window provided by the operating system. The user could perform these tasks by typing 
 the following commands.
@@ -281,9 +282,9 @@ The Java runtime system creates an array of strings containing `R5-D4` and `IG-8
 an argument to `main`. The strings can be accessed as shown below.
 
 ```java
-public static void main(String[] args) { 
-    for (int i = 0; i < args.length; i++) { 
-        System.out.println(args[i]);
+void main(String[] arguments) { 
+    for (int i = 0; i < arguments.length; i++) { 
+        IO.println(arguments[i]);
      }
 }
 ```

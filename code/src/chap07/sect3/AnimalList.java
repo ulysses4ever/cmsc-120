@@ -1,5 +1,3 @@
-package chap07.sect3;
-
 import java.util.ArrayList;
 
 /**
@@ -7,27 +5,24 @@ import java.util.ArrayList;
  *
  * @author Drue Coles
  */
-public class AnimalList {
+void main() {
+   ArrayList<String> animals = new ArrayList<>();
+   animals.add("ant");
+   animals.add("bat");
+   animals.add("cow");
+   animals.add("fox");
+   animals.add("yak");
+   IO.println(animals); // => [ant, bat, cow, fox, yak]
 
-   public static void main(String[] args) {
-      ArrayList<String> animals = new ArrayList<>();
-      animals.add("ant");
-      animals.add("bat");
-      animals.add("cow");
-      animals.add("fox");
-      animals.add("yak");
-      System.out.println(animals); // => [ant, bat, cow, fox, yak]
+   animals.add(2, "emu");
+   IO.println(animals); // => [ant, bat, emu, cow, fox, yak]
 
-      animals.add(2, "emu");
-      System.out.println(animals); // => [ant, bat, emu, cow, fox, yak]
+   animals.set(3, "pig");
+   IO.println(animals); // => [ant, bat, emu, pig, fox, yak]
 
-      animals.set(3, "pig");
-      System.out.println(animals); // => [ant, bat, emu, pig, fox, yak]
+   animals.remove(3);
+   IO.println(animals); // => [ant, bat, emu, fox, yak]
 
-      animals.remove(3);
-      System.out.println(animals); // => [ant, bat, emu, fox, yak]
-
-      animals.remove("fox");
-      System.out.println(animals); // => [ant, bat, emu, yak]
-   }
+   animals.remove("fox");
+   IO.println(animals); // => [ant, bat, emu, yak]
 }

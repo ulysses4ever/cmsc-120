@@ -1,5 +1,3 @@
-package chap07.sect3;
-
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -20,46 +18,43 @@ import java.util.Scanner;
  *
  * @author Drue Coles
  */
-public class Hailstones {
+void main() {
+   IO.print("Enter a positive integer: ");
+   Scanner in = new Scanner(System.in);
+   int initialTerm = in.nextInt();
 
-   public static void main(String[] args) {
-      System.out.print("Enter a positive integer: ");
-      Scanner in = new Scanner(System.in);
-      int initialTerm = in.nextInt();
+   IO.println("Calculating the hailstone sequence starting at %,d... ".formatted(initialTerm));
+   ArrayList<Integer> hailstones = getHailstones(initialTerm);
 
-      System.out.printf("Calculating the hailstone sequence starting at %,d... %n", initialTerm);
-      ArrayList<Integer> hailstones = getHailstones(initialTerm);
+   int numTerms = hailstones.size();
+   int maxValue = 0;
+   int records = 0;
 
-      int numTerms = hailstones.size();
-      int maxValue = 0;
-      int records = 0;
-
-      for (int n : hailstones) {
-         if (n > maxValue) {
-            maxValue = n;
-            records++;
-         }
+   for (int n : hailstones) {
+      if (n > maxValue) {
+         maxValue = n;
+         records++;
       }
-
-      System.out.printf("Number of terms: %,d %n", numTerms);
-      System.out.printf("Number of records: %,d %n", records);
-      System.out.printf("Maximum value: %,d %n", maxValue);
    }
 
-   /**
-    * Returns the hailstone sequence starting at n.
-    */
-   private static ArrayList<Integer> getHailstones(int n) {
-      ArrayList<Integer> hailstones = new ArrayList<>();
+   IO.println("Number of terms: %,d ".formatted(numTerms));
+   IO.println("Number of records: %,d ".formatted(records));
+   IO.println("Maximum value: %,d ".formatted(maxValue));
+}
+
+/**
+ * Returns the hailstone sequence starting at n.
+ */
+ArrayList<Integer> getHailstones(int n) {
+   ArrayList<Integer> hailstones = new ArrayList<>();
+   hailstones.add(n);
+   while (n > 1) {
+      if (n % 2 == 0) {
+         n /= 2;
+      } else {
+         n = 3 * n + 1;
+      }
       hailstones.add(n);
-      while (n > 1) {
-         if (n % 2 == 0) {
-            n /= 2;
-         } else {
-            n = 3 * n + 1;
-         }
-         hailstones.add(n);
-      }
-      return hailstones;
    }
+   return hailstones;
 }

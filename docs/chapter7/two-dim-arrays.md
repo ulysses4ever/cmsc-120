@@ -86,15 +86,15 @@ its `int` elements.
 // output the grid in tabular format 
 for (int[] row : grid) { 
     for (int tile : row) {
-        System.out.printf("%2d ", tile); 
+        IO.print("%2d ".formatted(tile)); 
     }
-    System.out.println(); // insert newline after each row 
+    IO.println(); // insert newline after each row 
 }
 ```
 
 Listing 7.4.2a brings these ideas together in a simple program.
 
-#### Listing 7.4.2a - [AnimalTable.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap07/sect4/AnimalTable.java)
+#### Listing 7.4.2a - [AnimalTable.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap07/sect4/AnimalTable.java)
 ``` java title="AnimalTable.java"
 --8<-- "code/src/chap07/sect4/AnimalTable.java"
 ```
@@ -117,7 +117,7 @@ previous one according to a fixed rule. The rows therefore represent successive 
 the columns represent positions in space. Displaying the completed array reveals that Rule 90 
 provides an alternative construction of the Sierpiński triangle (see Section 6.2.3).
 
-#### Listing 7.4.2b - [Rule90.java](https://github.com/drue-coles/cmsc-120/blob/master/code/src/chap07/sect4/Rule90.java)
+#### Listing 7.4.2b - [Rule90.java](https://github.com/ulysses4ever/cmsc-120/blob/master/code/src/chap07/sect4/Rule90.java)
 ``` java title="Rule90.java"
 --8<-- "code/src/chap07/sect4/Rule90.java"
 ```

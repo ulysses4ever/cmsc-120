@@ -1,5 +1,3 @@
-package chap07.sect4;
-
 import java.util.Arrays;
 
 /**
@@ -7,34 +5,31 @@ import java.util.Arrays;
  *
  * @author Drue Coles
  */
-public class AnimalTable {
+void main() {
+   String[][] animals = {
+      {"gorilla", "buffalo", "lobster", "cheetah"},
+      {"penguin", "quetzal", "meerkat", "octopus"},
+      {"vulture", "whippet", "raccoon", "wallaby"}
+   };
 
-   public static void main(String[] args) {
-      String[][] animals = {
-         {"gorilla", "buffalo", "lobster", "cheetah"},
-         {"penguin", "quetzal", "meerkat", "octopus"},
-         {"vulture", "whippet", "raccoon", "wallaby"}
-      };
+   IO.println(toString(animals));
 
-      System.out.println(toString(animals));
-
-      for (String[] row : animals) {
-         Arrays.sort(row);
-      }
-      System.out.println(toString(animals));
+   for (String[] row : animals) {
+      Arrays.sort(row);
    }
+   IO.println(toString(animals));
+}
 
-   /**
-    * Returns a string representation of a 2D array with rows separated by newlines.
-    */
-   private static String toString(String[][] arr) {
-      String result = "";
-      for (String[] row : arr) {
-         for (String item : row) {
-            result += item + " ";
-         }
-         result += "\n"; // end of row
+/**
+ * Returns a string representation of a 2D array with rows separated by newlines.
+ */
+String toString(String[][] arr) {
+   String result = "";
+   for (String[] row : arr) {
+      for (String item : row) {
+         result += item + " ";
       }
-      return result;
+      result += "\n"; // end of row
    }
+   return result;
 }

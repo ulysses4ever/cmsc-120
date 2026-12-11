@@ -1,5 +1,3 @@
-package chap07.sect4;
-
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.scene.layout.Pane;
@@ -55,7 +53,7 @@ public class Rule90 extends Application {
      * and 0s everywhere else. Each subsequent row is obtained from the previous one by applying
      * Rule 90.
      */
-    private static int[][] spaceTimeHistoryRule90(int n) {
+    int[][] spaceTimeHistoryRule90(int n) {
         int[][] grid = new int[n][n];
         grid[0][n / 2] = 1; // initial condition: a single 1 in the center
 
@@ -72,14 +70,14 @@ public class Rule90 extends Application {
     /**
      * Returns grid[i][j] if j is in bounds, and 0 otherwise.
      */
-    private static int get(int[][] grid, int i, int j) {
+    int get(int[][] grid, int i, int j) {
         if (j < 0 || j >= grid[i].length) {
             return 0;
         }
         return grid[i][j];
     }
 
-    public static void main(String[] args) {
-        launch(args);
+    void main() {
+        launch();
     }
 }
